@@ -1,0 +1,50 @@
+<?php
+
+use App\Http\Controllers\Api\AI\ConversationController;
+use App\Http\Controllers\Api\AI\MessageController;
+use App\Http\Controllers\Api\AI\MessageFileController;
+use App\Http\Controllers\Api\AI\SettingController;
+use App\Http\Controllers\Api\AI\ToolCallController;
+use App\Http\Controllers\Api\CartController;
+use App\Http\Controllers\Api\CategoryController;
+use App\Http\Controllers\Api\CustomerOrderController;
+use App\Http\Controllers\Api\FileController;
+use App\Http\Controllers\Api\HashtagController;
+use App\Http\Controllers\Api\HashtagPostController;
+use App\Http\Controllers\Api\NotificationController;
+use App\Http\Controllers\Api\PaymentController;
+use App\Http\Controllers\Api\PostController;
+use App\Http\Controllers\Api\PricingController;
+use App\Http\Controllers\Api\PricingDescriptionController;
+use App\Http\Controllers\Api\ProductController;
+use App\Http\Controllers\Api\ReactionController;
+use App\Http\Controllers\Api\RoleController;
+use App\Http\Controllers\Api\RoleUserController;
+use App\Http\Controllers\Api\SpecificationController;
+use App\Http\Controllers\Api\UserController;
+use Illuminate\Support\Facades\Route;
+
+Route::middleware(['web', 'auth', 'can:manage-admin', 'throttle:60,1'])->prefix('v1')->group(function (): void {
+    Route::apiResource('users', UserController::class)->parameters(['users' => 'record'])->only(['index', 'show']);
+    Route::apiResource('roles', RoleController::class)->parameters(['roles' => 'record'])->only(['index', 'show']);
+    Route::apiResource('role-user', RoleUserController::class)->parameters(['role-user' => 'record'])->only(['index', 'show']);
+    Route::apiResource('carts', CartController::class)->parameters(['carts' => 'record'])->only(['index', 'show']);
+    Route::apiResource('payments', PaymentController::class)->parameters(['payments' => 'record'])->only(['index', 'show']);
+    Route::apiResource('categories', CategoryController::class)->parameters(['categories' => 'record'])->only(['index', 'show']);
+    Route::apiResource('products', ProductController::class)->parameters(['products' => 'record'])->only(['index', 'show']);
+    Route::apiResource('posts', PostController::class)->parameters(['posts' => 'record'])->only(['index', 'show']);
+    Route::apiResource('files', FileController::class)->parameters(['files' => 'record'])->only(['index', 'show']);
+    Route::apiResource('notifications', NotificationController::class)->parameters(['notifications' => 'record'])->only(['index', 'show']);
+    Route::apiResource('pricings', PricingController::class)->parameters(['pricings' => 'record'])->only(['index', 'show']);
+    Route::apiResource('pricing-descriptions', PricingDescriptionController::class)->parameters(['pricing-descriptions' => 'record'])->only(['index', 'show']);
+    Route::apiResource('hashtags', HashtagController::class)->parameters(['hashtags' => 'record'])->only(['index', 'show']);
+    Route::apiResource('reactions', ReactionController::class)->parameters(['reactions' => 'record'])->only(['index', 'show']);
+    Route::apiResource('customer-orders', CustomerOrderController::class)->parameters(['customer-orders' => 'record'])->only(['index', 'show']);
+    Route::apiResource('specifications', SpecificationController::class)->parameters(['specifications' => 'record'])->only(['index', 'show']);
+    Route::apiResource('hashtag-post', HashtagPostController::class)->parameters(['hashtag-post' => 'record'])->only(['index', 'show']);
+    Route::apiResource('ai-conversations', ConversationController::class)->parameters(['ai-conversations' => 'record'])->only(['index', 'show']);
+    Route::apiResource('ai-messages', MessageController::class)->parameters(['ai-messages' => 'record'])->only(['index', 'show']);
+    Route::apiResource('ai-message-files', MessageFileController::class)->parameters(['ai-message-files' => 'record'])->only(['index', 'show']);
+    Route::apiResource('ai-tool-calls', ToolCallController::class)->parameters(['ai-tool-calls' => 'record'])->only(['index', 'show']);
+    Route::apiResource('ai-settings', SettingController::class)->parameters(['ai-settings' => 'record'])->only(['index', 'show']);
+});

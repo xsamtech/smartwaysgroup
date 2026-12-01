@@ -1,0 +1,3747 @@
+{
+    "AD": {
+        "code": "AD",
+        "code_alpha3": "AND",
+        "flag": "https://flagcdn.com/w320/ad.png",
+        "phone_code": "+376",
+        "phone_codes": [
+            "+376"
+        ],
+        "en": {
+            "name": "Andorra"
+        },
+        "fr": {
+            "name": "Andorre"
+        }
+    },
+    "AE": {
+        "code": "AE",
+        "code_alpha3": "ARE",
+        "flag": "https://flagcdn.com/w320/ae.png",
+        "phone_code": "+971",
+        "phone_codes": [
+            "+971"
+        ],
+        "en": {
+            "name": "United Arab Emirates"
+        },
+        "fr": {
+            "name": "Émirats arabes unis"
+        }
+    },
+    "AF": {
+        "code": "AF",
+        "code_alpha3": "AFG",
+        "flag": "https://flagcdn.com/w320/af.png",
+        "phone_code": "+93",
+        "phone_codes": [
+            "+93"
+        ],
+        "en": {
+            "name": "Afghanistan"
+        },
+        "fr": {
+            "name": "Afghanistan"
+        }
+    },
+    "AG": {
+        "code": "AG",
+        "code_alpha3": "ATG",
+        "flag": "https://flagcdn.com/w320/ag.png",
+        "phone_code": "+1268",
+        "phone_codes": [
+            "+1268"
+        ],
+        "en": {
+            "name": "Antigua & Barbuda"
+        },
+        "fr": {
+            "name": "Antigua-et-Barbuda"
+        }
+    },
+    "AI": {
+        "code": "AI",
+        "code_alpha3": "AIA",
+        "flag": "https://flagcdn.com/w320/ai.png",
+        "phone_code": "+1264",
+        "phone_codes": [
+            "+1264"
+        ],
+        "en": {
+            "name": "Anguilla"
+        },
+        "fr": {
+            "name": "Anguilla"
+        }
+    },
+    "AL": {
+        "code": "AL",
+        "code_alpha3": "ALB",
+        "flag": "https://flagcdn.com/w320/al.png",
+        "phone_code": "+355",
+        "phone_codes": [
+            "+355"
+        ],
+        "en": {
+            "name": "Albania"
+        },
+        "fr": {
+            "name": "Albanie"
+        }
+    },
+    "AM": {
+        "code": "AM",
+        "code_alpha3": "ARM",
+        "flag": "https://flagcdn.com/w320/am.png",
+        "phone_code": "+374",
+        "phone_codes": [
+            "+374"
+        ],
+        "en": {
+            "name": "Armenia"
+        },
+        "fr": {
+            "name": "Arménie"
+        }
+    },
+    "AO": {
+        "code": "AO",
+        "code_alpha3": "AGO",
+        "flag": "https://flagcdn.com/w320/ao.png",
+        "phone_code": "+244",
+        "phone_codes": [
+            "+244"
+        ],
+        "en": {
+            "name": "Angola"
+        },
+        "fr": {
+            "name": "Angola"
+        }
+    },
+    "AQ": {
+        "code": "AQ",
+        "code_alpha3": "ATA",
+        "flag": "https://flagcdn.com/w320/aq.png",
+        "phone_code": null,
+        "phone_codes": [],
+        "en": {
+            "name": "Antarctica"
+        },
+        "fr": {
+            "name": "Antarctique"
+        }
+    },
+    "AR": {
+        "code": "AR",
+        "code_alpha3": "ARG",
+        "flag": "https://flagcdn.com/w320/ar.png",
+        "phone_code": "+54",
+        "phone_codes": [
+            "+54"
+        ],
+        "en": {
+            "name": "Argentina"
+        },
+        "fr": {
+            "name": "Argentine"
+        }
+    },
+    "AS": {
+        "code": "AS",
+        "code_alpha3": "ASM",
+        "flag": "https://flagcdn.com/w320/as.png",
+        "phone_code": "+1684",
+        "phone_codes": [
+            "+1684"
+        ],
+        "en": {
+            "name": "American Samoa"
+        },
+        "fr": {
+            "name": "Samoa américaines"
+        }
+    },
+    "AT": {
+        "code": "AT",
+        "code_alpha3": "AUT",
+        "flag": "https://flagcdn.com/w320/at.png",
+        "phone_code": "+43",
+        "phone_codes": [
+            "+43"
+        ],
+        "en": {
+            "name": "Austria"
+        },
+        "fr": {
+            "name": "Autriche"
+        }
+    },
+    "AU": {
+        "code": "AU",
+        "code_alpha3": "AUS",
+        "flag": "https://flagcdn.com/w320/au.png",
+        "phone_code": "+61",
+        "phone_codes": [
+            "+61"
+        ],
+        "en": {
+            "name": "Australia"
+        },
+        "fr": {
+            "name": "Australie"
+        }
+    },
+    "AW": {
+        "code": "AW",
+        "code_alpha3": "ABW",
+        "flag": "https://flagcdn.com/w320/aw.png",
+        "phone_code": "+297",
+        "phone_codes": [
+            "+297"
+        ],
+        "en": {
+            "name": "Aruba"
+        },
+        "fr": {
+            "name": "Aruba"
+        }
+    },
+    "AX": {
+        "code": "AX",
+        "code_alpha3": "ALA",
+        "flag": "https://flagcdn.com/w320/ax.png",
+        "phone_code": "+358",
+        "phone_codes": [
+            "+358"
+        ],
+        "en": {
+            "name": "Åland Islands"
+        },
+        "fr": {
+            "name": "Îles Åland"
+        }
+    },
+    "AZ": {
+        "code": "AZ",
+        "code_alpha3": "AZE",
+        "flag": "https://flagcdn.com/w320/az.png",
+        "phone_code": "+994",
+        "phone_codes": [
+            "+994"
+        ],
+        "en": {
+            "name": "Azerbaijan"
+        },
+        "fr": {
+            "name": "Azerbaïdjan"
+        }
+    },
+    "BA": {
+        "code": "BA",
+        "code_alpha3": "BIH",
+        "flag": "https://flagcdn.com/w320/ba.png",
+        "phone_code": "+387",
+        "phone_codes": [
+            "+387"
+        ],
+        "en": {
+            "name": "Bosnia & Herzegovina"
+        },
+        "fr": {
+            "name": "Bosnie-Herzégovine"
+        }
+    },
+    "BB": {
+        "code": "BB",
+        "code_alpha3": "BRB",
+        "flag": "https://flagcdn.com/w320/bb.png",
+        "phone_code": "+1246",
+        "phone_codes": [
+            "+1246"
+        ],
+        "en": {
+            "name": "Barbados"
+        },
+        "fr": {
+            "name": "Barbade"
+        }
+    },
+    "BD": {
+        "code": "BD",
+        "code_alpha3": "BGD",
+        "flag": "https://flagcdn.com/w320/bd.png",
+        "phone_code": "+880",
+        "phone_codes": [
+            "+880"
+        ],
+        "en": {
+            "name": "Bangladesh"
+        },
+        "fr": {
+            "name": "Bangladesh"
+        }
+    },
+    "BE": {
+        "code": "BE",
+        "code_alpha3": "BEL",
+        "flag": "https://flagcdn.com/w320/be.png",
+        "phone_code": "+32",
+        "phone_codes": [
+            "+32"
+        ],
+        "en": {
+            "name": "Belgium"
+        },
+        "fr": {
+            "name": "Belgique"
+        }
+    },
+    "BF": {
+        "code": "BF",
+        "code_alpha3": "BFA",
+        "flag": "https://flagcdn.com/w320/bf.png",
+        "phone_code": "+226",
+        "phone_codes": [
+            "+226"
+        ],
+        "en": {
+            "name": "Burkina Faso"
+        },
+        "fr": {
+            "name": "Burkina Faso"
+        }
+    },
+    "BG": {
+        "code": "BG",
+        "code_alpha3": "BGR",
+        "flag": "https://flagcdn.com/w320/bg.png",
+        "phone_code": "+359",
+        "phone_codes": [
+            "+359"
+        ],
+        "en": {
+            "name": "Bulgaria"
+        },
+        "fr": {
+            "name": "Bulgarie"
+        }
+    },
+    "BH": {
+        "code": "BH",
+        "code_alpha3": "BHR",
+        "flag": "https://flagcdn.com/w320/bh.png",
+        "phone_code": "+973",
+        "phone_codes": [
+            "+973"
+        ],
+        "en": {
+            "name": "Bahrain"
+        },
+        "fr": {
+            "name": "Bahreïn"
+        }
+    },
+    "BI": {
+        "code": "BI",
+        "code_alpha3": "BDI",
+        "flag": "https://flagcdn.com/w320/bi.png",
+        "phone_code": "+257",
+        "phone_codes": [
+            "+257"
+        ],
+        "en": {
+            "name": "Burundi"
+        },
+        "fr": {
+            "name": "Burundi"
+        }
+    },
+    "BJ": {
+        "code": "BJ",
+        "code_alpha3": "BEN",
+        "flag": "https://flagcdn.com/w320/bj.png",
+        "phone_code": "+229",
+        "phone_codes": [
+            "+229"
+        ],
+        "en": {
+            "name": "Benin"
+        },
+        "fr": {
+            "name": "Bénin"
+        }
+    },
+    "BL": {
+        "code": "BL",
+        "code_alpha3": "BLM",
+        "flag": "https://flagcdn.com/w320/bl.png",
+        "phone_code": "+590",
+        "phone_codes": [
+            "+590"
+        ],
+        "en": {
+            "name": "St. Barthélemy"
+        },
+        "fr": {
+            "name": "Saint-Barthélemy"
+        }
+    },
+    "BM": {
+        "code": "BM",
+        "code_alpha3": "BMU",
+        "flag": "https://flagcdn.com/w320/bm.png",
+        "phone_code": "+1441",
+        "phone_codes": [
+            "+1441"
+        ],
+        "en": {
+            "name": "Bermuda"
+        },
+        "fr": {
+            "name": "Bermudes"
+        }
+    },
+    "BN": {
+        "code": "BN",
+        "code_alpha3": "BRN",
+        "flag": "https://flagcdn.com/w320/bn.png",
+        "phone_code": "+673",
+        "phone_codes": [
+            "+673"
+        ],
+        "en": {
+            "name": "Brunei"
+        },
+        "fr": {
+            "name": "Brunei"
+        }
+    },
+    "BO": {
+        "code": "BO",
+        "code_alpha3": "BOL",
+        "flag": "https://flagcdn.com/w320/bo.png",
+        "phone_code": "+591",
+        "phone_codes": [
+            "+591"
+        ],
+        "en": {
+            "name": "Bolivia"
+        },
+        "fr": {
+            "name": "Bolivie"
+        }
+    },
+    "BQ": {
+        "code": "BQ",
+        "code_alpha3": "BES",
+        "flag": "https://flagcdn.com/w320/bq.png",
+        "phone_code": "+599",
+        "phone_codes": [
+            "+599"
+        ],
+        "en": {
+            "name": "Caribbean Netherlands"
+        },
+        "fr": {
+            "name": "Pays-Bas caribéens"
+        }
+    },
+    "BR": {
+        "code": "BR",
+        "code_alpha3": "BRA",
+        "flag": "https://flagcdn.com/w320/br.png",
+        "phone_code": "+55",
+        "phone_codes": [
+            "+55"
+        ],
+        "en": {
+            "name": "Brazil"
+        },
+        "fr": {
+            "name": "Brésil"
+        }
+    },
+    "BS": {
+        "code": "BS",
+        "code_alpha3": "BHS",
+        "flag": "https://flagcdn.com/w320/bs.png",
+        "phone_code": "+1242",
+        "phone_codes": [
+            "+1242"
+        ],
+        "en": {
+            "name": "Bahamas"
+        },
+        "fr": {
+            "name": "Bahamas"
+        }
+    },
+    "BT": {
+        "code": "BT",
+        "code_alpha3": "BTN",
+        "flag": "https://flagcdn.com/w320/bt.png",
+        "phone_code": "+975",
+        "phone_codes": [
+            "+975"
+        ],
+        "en": {
+            "name": "Bhutan"
+        },
+        "fr": {
+            "name": "Bhoutan"
+        }
+    },
+    "BV": {
+        "code": "BV",
+        "code_alpha3": "BVT",
+        "flag": "https://flagcdn.com/w320/bv.png",
+        "phone_code": null,
+        "phone_codes": [],
+        "en": {
+            "name": "Bouvet Island"
+        },
+        "fr": {
+            "name": "Île Bouvet"
+        }
+    },
+    "BW": {
+        "code": "BW",
+        "code_alpha3": "BWA",
+        "flag": "https://flagcdn.com/w320/bw.png",
+        "phone_code": "+267",
+        "phone_codes": [
+            "+267"
+        ],
+        "en": {
+            "name": "Botswana"
+        },
+        "fr": {
+            "name": "Botswana"
+        }
+    },
+    "BY": {
+        "code": "BY",
+        "code_alpha3": "BLR",
+        "flag": "https://flagcdn.com/w320/by.png",
+        "phone_code": "+375",
+        "phone_codes": [
+            "+375"
+        ],
+        "en": {
+            "name": "Belarus"
+        },
+        "fr": {
+            "name": "Biélorussie"
+        }
+    },
+    "BZ": {
+        "code": "BZ",
+        "code_alpha3": "BLZ",
+        "flag": "https://flagcdn.com/w320/bz.png",
+        "phone_code": "+501",
+        "phone_codes": [
+            "+501"
+        ],
+        "en": {
+            "name": "Belize"
+        },
+        "fr": {
+            "name": "Belize"
+        }
+    },
+    "CA": {
+        "code": "CA",
+        "code_alpha3": "CAN",
+        "flag": "https://flagcdn.com/w320/ca.png",
+        "phone_code": "+1",
+        "phone_codes": [
+            "+1"
+        ],
+        "en": {
+            "name": "Canada"
+        },
+        "fr": {
+            "name": "Canada"
+        }
+    },
+    "CC": {
+        "code": "CC",
+        "code_alpha3": "CCK",
+        "flag": "https://flagcdn.com/w320/cc.png",
+        "phone_code": "+61",
+        "phone_codes": [
+            "+61"
+        ],
+        "en": {
+            "name": "Cocos (Keeling) Islands"
+        },
+        "fr": {
+            "name": "Îles Cocos"
+        }
+    },
+    "CD": {
+        "code": "CD",
+        "code_alpha3": "COD",
+        "flag": "https://flagcdn.com/w320/cd.png",
+        "phone_code": "+243",
+        "phone_codes": [
+            "+243"
+        ],
+        "en": {
+            "name": "Democratic Republic of the Congo"
+        },
+        "fr": {
+            "name": "République démocratique du Congo"
+        }
+    },
+    "CF": {
+        "code": "CF",
+        "code_alpha3": "CAF",
+        "flag": "https://flagcdn.com/w320/cf.png",
+        "phone_code": "+236",
+        "phone_codes": [
+            "+236"
+        ],
+        "en": {
+            "name": "Central African Republic"
+        },
+        "fr": {
+            "name": "République centrafricaine"
+        }
+    },
+    "CG": {
+        "code": "CG",
+        "code_alpha3": "COG",
+        "flag": "https://flagcdn.com/w320/cg.png",
+        "phone_code": "+242",
+        "phone_codes": [
+            "+242"
+        ],
+        "en": {
+            "name": "Republic of the Congo"
+        },
+        "fr": {
+            "name": "République du Congo"
+        }
+    },
+    "CH": {
+        "code": "CH",
+        "code_alpha3": "CHE",
+        "flag": "https://flagcdn.com/w320/ch.png",
+        "phone_code": "+41",
+        "phone_codes": [
+            "+41"
+        ],
+        "en": {
+            "name": "Switzerland"
+        },
+        "fr": {
+            "name": "Suisse"
+        }
+    },
+    "CI": {
+        "code": "CI",
+        "code_alpha3": "CIV",
+        "flag": "https://flagcdn.com/w320/ci.png",
+        "phone_code": "+225",
+        "phone_codes": [
+            "+225"
+        ],
+        "en": {
+            "name": "Côte d’Ivoire"
+        },
+        "fr": {
+            "name": "Côte d’Ivoire"
+        }
+    },
+    "CK": {
+        "code": "CK",
+        "code_alpha3": "COK",
+        "flag": "https://flagcdn.com/w320/ck.png",
+        "phone_code": "+682",
+        "phone_codes": [
+            "+682"
+        ],
+        "en": {
+            "name": "Cook Islands"
+        },
+        "fr": {
+            "name": "Îles Cook"
+        }
+    },
+    "CL": {
+        "code": "CL",
+        "code_alpha3": "CHL",
+        "flag": "https://flagcdn.com/w320/cl.png",
+        "phone_code": "+56",
+        "phone_codes": [
+            "+56"
+        ],
+        "en": {
+            "name": "Chile"
+        },
+        "fr": {
+            "name": "Chili"
+        }
+    },
+    "CM": {
+        "code": "CM",
+        "code_alpha3": "CMR",
+        "flag": "https://flagcdn.com/w320/cm.png",
+        "phone_code": "+237",
+        "phone_codes": [
+            "+237"
+        ],
+        "en": {
+            "name": "Cameroon"
+        },
+        "fr": {
+            "name": "Cameroun"
+        }
+    },
+    "CN": {
+        "code": "CN",
+        "code_alpha3": "CHN",
+        "flag": "https://flagcdn.com/w320/cn.png",
+        "phone_code": "+86",
+        "phone_codes": [
+            "+86"
+        ],
+        "en": {
+            "name": "China"
+        },
+        "fr": {
+            "name": "Chine"
+        }
+    },
+    "CO": {
+        "code": "CO",
+        "code_alpha3": "COL",
+        "flag": "https://flagcdn.com/w320/co.png",
+        "phone_code": "+57",
+        "phone_codes": [
+            "+57"
+        ],
+        "en": {
+            "name": "Colombia"
+        },
+        "fr": {
+            "name": "Colombie"
+        }
+    },
+    "CR": {
+        "code": "CR",
+        "code_alpha3": "CRI",
+        "flag": "https://flagcdn.com/w320/cr.png",
+        "phone_code": "+506",
+        "phone_codes": [
+            "+506"
+        ],
+        "en": {
+            "name": "Costa Rica"
+        },
+        "fr": {
+            "name": "Costa Rica"
+        }
+    },
+    "CU": {
+        "code": "CU",
+        "code_alpha3": "CUB",
+        "flag": "https://flagcdn.com/w320/cu.png",
+        "phone_code": "+53",
+        "phone_codes": [
+            "+53"
+        ],
+        "en": {
+            "name": "Cuba"
+        },
+        "fr": {
+            "name": "Cuba"
+        }
+    },
+    "CV": {
+        "code": "CV",
+        "code_alpha3": "CPV",
+        "flag": "https://flagcdn.com/w320/cv.png",
+        "phone_code": "+238",
+        "phone_codes": [
+            "+238"
+        ],
+        "en": {
+            "name": "Cape Verde"
+        },
+        "fr": {
+            "name": "Cap-Vert"
+        }
+    },
+    "CW": {
+        "code": "CW",
+        "code_alpha3": "CUW",
+        "flag": "https://flagcdn.com/w320/cw.png",
+        "phone_code": "+599",
+        "phone_codes": [
+            "+599"
+        ],
+        "en": {
+            "name": "Curaçao"
+        },
+        "fr": {
+            "name": "Curaçao"
+        }
+    },
+    "CX": {
+        "code": "CX",
+        "code_alpha3": "CXR",
+        "flag": "https://flagcdn.com/w320/cx.png",
+        "phone_code": "+61",
+        "phone_codes": [
+            "+61"
+        ],
+        "en": {
+            "name": "Christmas Island"
+        },
+        "fr": {
+            "name": "Île Christmas"
+        }
+    },
+    "CY": {
+        "code": "CY",
+        "code_alpha3": "CYP",
+        "flag": "https://flagcdn.com/w320/cy.png",
+        "phone_code": "+357",
+        "phone_codes": [
+            "+357"
+        ],
+        "en": {
+            "name": "Cyprus"
+        },
+        "fr": {
+            "name": "Chypre"
+        }
+    },
+    "CZ": {
+        "code": "CZ",
+        "code_alpha3": "CZE",
+        "flag": "https://flagcdn.com/w320/cz.png",
+        "phone_code": "+420",
+        "phone_codes": [
+            "+420"
+        ],
+        "en": {
+            "name": "Czechia"
+        },
+        "fr": {
+            "name": "Tchéquie"
+        }
+    },
+    "DE": {
+        "code": "DE",
+        "code_alpha3": "DEU",
+        "flag": "https://flagcdn.com/w320/de.png",
+        "phone_code": "+49",
+        "phone_codes": [
+            "+49"
+        ],
+        "en": {
+            "name": "Germany"
+        },
+        "fr": {
+            "name": "Allemagne"
+        }
+    },
+    "DJ": {
+        "code": "DJ",
+        "code_alpha3": "DJI",
+        "flag": "https://flagcdn.com/w320/dj.png",
+        "phone_code": "+253",
+        "phone_codes": [
+            "+253"
+        ],
+        "en": {
+            "name": "Djibouti"
+        },
+        "fr": {
+            "name": "Djibouti"
+        }
+    },
+    "DK": {
+        "code": "DK",
+        "code_alpha3": "DNK",
+        "flag": "https://flagcdn.com/w320/dk.png",
+        "phone_code": "+45",
+        "phone_codes": [
+            "+45"
+        ],
+        "en": {
+            "name": "Denmark"
+        },
+        "fr": {
+            "name": "Danemark"
+        }
+    },
+    "DM": {
+        "code": "DM",
+        "code_alpha3": "DMA",
+        "flag": "https://flagcdn.com/w320/dm.png",
+        "phone_code": "+1767",
+        "phone_codes": [
+            "+1767"
+        ],
+        "en": {
+            "name": "Dominica"
+        },
+        "fr": {
+            "name": "Dominique"
+        }
+    },
+    "DO": {
+        "code": "DO",
+        "code_alpha3": "DOM",
+        "flag": "https://flagcdn.com/w320/do.png",
+        "phone_code": "+1809",
+        "phone_codes": [
+            "+1809",
+            "+1829",
+            "+1849"
+        ],
+        "en": {
+            "name": "Dominican Republic"
+        },
+        "fr": {
+            "name": "République dominicaine"
+        }
+    },
+    "DZ": {
+        "code": "DZ",
+        "code_alpha3": "DZA",
+        "flag": "https://flagcdn.com/w320/dz.png",
+        "phone_code": "+213",
+        "phone_codes": [
+            "+213"
+        ],
+        "en": {
+            "name": "Algeria"
+        },
+        "fr": {
+            "name": "Algérie"
+        }
+    },
+    "EC": {
+        "code": "EC",
+        "code_alpha3": "ECU",
+        "flag": "https://flagcdn.com/w320/ec.png",
+        "phone_code": "+593",
+        "phone_codes": [
+            "+593"
+        ],
+        "en": {
+            "name": "Ecuador"
+        },
+        "fr": {
+            "name": "Équateur"
+        }
+    },
+    "EE": {
+        "code": "EE",
+        "code_alpha3": "EST",
+        "flag": "https://flagcdn.com/w320/ee.png",
+        "phone_code": "+372",
+        "phone_codes": [
+            "+372"
+        ],
+        "en": {
+            "name": "Estonia"
+        },
+        "fr": {
+            "name": "Estonie"
+        }
+    },
+    "EG": {
+        "code": "EG",
+        "code_alpha3": "EGY",
+        "flag": "https://flagcdn.com/w320/eg.png",
+        "phone_code": "+20",
+        "phone_codes": [
+            "+20"
+        ],
+        "en": {
+            "name": "Egypt"
+        },
+        "fr": {
+            "name": "Égypte"
+        }
+    },
+    "EH": {
+        "code": "EH",
+        "code_alpha3": "ESH",
+        "flag": "https://flagcdn.com/w320/eh.png",
+        "phone_code": "+212",
+        "phone_codes": [
+            "+212"
+        ],
+        "en": {
+            "name": "Western Sahara"
+        },
+        "fr": {
+            "name": "Sahara occidental"
+        }
+    },
+    "ER": {
+        "code": "ER",
+        "code_alpha3": "ERI",
+        "flag": "https://flagcdn.com/w320/er.png",
+        "phone_code": "+291",
+        "phone_codes": [
+            "+291"
+        ],
+        "en": {
+            "name": "Eritrea"
+        },
+        "fr": {
+            "name": "Érythrée"
+        }
+    },
+    "ES": {
+        "code": "ES",
+        "code_alpha3": "ESP",
+        "flag": "https://flagcdn.com/w320/es.png",
+        "phone_code": "+34",
+        "phone_codes": [
+            "+34"
+        ],
+        "en": {
+            "name": "Spain"
+        },
+        "fr": {
+            "name": "Espagne"
+        }
+    },
+    "ET": {
+        "code": "ET",
+        "code_alpha3": "ETH",
+        "flag": "https://flagcdn.com/w320/et.png",
+        "phone_code": "+251",
+        "phone_codes": [
+            "+251"
+        ],
+        "en": {
+            "name": "Ethiopia"
+        },
+        "fr": {
+            "name": "Éthiopie"
+        }
+    },
+    "FI": {
+        "code": "FI",
+        "code_alpha3": "FIN",
+        "flag": "https://flagcdn.com/w320/fi.png",
+        "phone_code": "+358",
+        "phone_codes": [
+            "+358"
+        ],
+        "en": {
+            "name": "Finland"
+        },
+        "fr": {
+            "name": "Finlande"
+        }
+    },
+    "FJ": {
+        "code": "FJ",
+        "code_alpha3": "FJI",
+        "flag": "https://flagcdn.com/w320/fj.png",
+        "phone_code": "+679",
+        "phone_codes": [
+            "+679"
+        ],
+        "en": {
+            "name": "Fiji"
+        },
+        "fr": {
+            "name": "Fidji"
+        }
+    },
+    "FK": {
+        "code": "FK",
+        "code_alpha3": "FLK",
+        "flag": "https://flagcdn.com/w320/fk.png",
+        "phone_code": "+500",
+        "phone_codes": [
+            "+500"
+        ],
+        "en": {
+            "name": "Falkland Islands"
+        },
+        "fr": {
+            "name": "Îles Malouines"
+        }
+    },
+    "FM": {
+        "code": "FM",
+        "code_alpha3": "FSM",
+        "flag": "https://flagcdn.com/w320/fm.png",
+        "phone_code": "+691",
+        "phone_codes": [
+            "+691"
+        ],
+        "en": {
+            "name": "Micronesia"
+        },
+        "fr": {
+            "name": "Micronésie"
+        }
+    },
+    "FO": {
+        "code": "FO",
+        "code_alpha3": "FRO",
+        "flag": "https://flagcdn.com/w320/fo.png",
+        "phone_code": "+298",
+        "phone_codes": [
+            "+298"
+        ],
+        "en": {
+            "name": "Faroe Islands"
+        },
+        "fr": {
+            "name": "Îles Féroé"
+        }
+    },
+    "FR": {
+        "code": "FR",
+        "code_alpha3": "FRA",
+        "flag": "https://flagcdn.com/w320/fr.png",
+        "phone_code": "+33",
+        "phone_codes": [
+            "+33"
+        ],
+        "en": {
+            "name": "France"
+        },
+        "fr": {
+            "name": "France"
+        }
+    },
+    "GA": {
+        "code": "GA",
+        "code_alpha3": "GAB",
+        "flag": "https://flagcdn.com/w320/ga.png",
+        "phone_code": "+241",
+        "phone_codes": [
+            "+241"
+        ],
+        "en": {
+            "name": "Gabon"
+        },
+        "fr": {
+            "name": "Gabon"
+        }
+    },
+    "GB": {
+        "code": "GB",
+        "code_alpha3": "GBR",
+        "flag": "https://flagcdn.com/w320/gb.png",
+        "phone_code": "+44",
+        "phone_codes": [
+            "+44"
+        ],
+        "en": {
+            "name": "United Kingdom"
+        },
+        "fr": {
+            "name": "Royaume-Uni"
+        }
+    },
+    "GD": {
+        "code": "GD",
+        "code_alpha3": "GRD",
+        "flag": "https://flagcdn.com/w320/gd.png",
+        "phone_code": "+1473",
+        "phone_codes": [
+            "+1473"
+        ],
+        "en": {
+            "name": "Grenada"
+        },
+        "fr": {
+            "name": "Grenade"
+        }
+    },
+    "GE": {
+        "code": "GE",
+        "code_alpha3": "GEO",
+        "flag": "https://flagcdn.com/w320/ge.png",
+        "phone_code": "+995",
+        "phone_codes": [
+            "+995"
+        ],
+        "en": {
+            "name": "Georgia"
+        },
+        "fr": {
+            "name": "Géorgie"
+        }
+    },
+    "GF": {
+        "code": "GF",
+        "code_alpha3": "GUF",
+        "flag": "https://flagcdn.com/w320/gf.png",
+        "phone_code": "+594",
+        "phone_codes": [
+            "+594"
+        ],
+        "en": {
+            "name": "French Guiana"
+        },
+        "fr": {
+            "name": "Guyane française"
+        }
+    },
+    "GG": {
+        "code": "GG",
+        "code_alpha3": "GGY",
+        "flag": "https://flagcdn.com/w320/gg.png",
+        "phone_code": "+44",
+        "phone_codes": [
+            "+44"
+        ],
+        "en": {
+            "name": "Guernsey"
+        },
+        "fr": {
+            "name": "Guernesey"
+        }
+    },
+    "GH": {
+        "code": "GH",
+        "code_alpha3": "GHA",
+        "flag": "https://flagcdn.com/w320/gh.png",
+        "phone_code": "+233",
+        "phone_codes": [
+            "+233"
+        ],
+        "en": {
+            "name": "Ghana"
+        },
+        "fr": {
+            "name": "Ghana"
+        }
+    },
+    "GI": {
+        "code": "GI",
+        "code_alpha3": "GIB",
+        "flag": "https://flagcdn.com/w320/gi.png",
+        "phone_code": "+350",
+        "phone_codes": [
+            "+350"
+        ],
+        "en": {
+            "name": "Gibraltar"
+        },
+        "fr": {
+            "name": "Gibraltar"
+        }
+    },
+    "GL": {
+        "code": "GL",
+        "code_alpha3": "GRL",
+        "flag": "https://flagcdn.com/w320/gl.png",
+        "phone_code": "+299",
+        "phone_codes": [
+            "+299"
+        ],
+        "en": {
+            "name": "Greenland"
+        },
+        "fr": {
+            "name": "Groenland"
+        }
+    },
+    "GM": {
+        "code": "GM",
+        "code_alpha3": "GMB",
+        "flag": "https://flagcdn.com/w320/gm.png",
+        "phone_code": "+220",
+        "phone_codes": [
+            "+220"
+        ],
+        "en": {
+            "name": "Gambia"
+        },
+        "fr": {
+            "name": "Gambie"
+        }
+    },
+    "GN": {
+        "code": "GN",
+        "code_alpha3": "GIN",
+        "flag": "https://flagcdn.com/w320/gn.png",
+        "phone_code": "+224",
+        "phone_codes": [
+            "+224"
+        ],
+        "en": {
+            "name": "Guinea"
+        },
+        "fr": {
+            "name": "Guinée"
+        }
+    },
+    "GP": {
+        "code": "GP",
+        "code_alpha3": "GLP",
+        "flag": "https://flagcdn.com/w320/gp.png",
+        "phone_code": "+590",
+        "phone_codes": [
+            "+590"
+        ],
+        "en": {
+            "name": "Guadeloupe"
+        },
+        "fr": {
+            "name": "Guadeloupe"
+        }
+    },
+    "GQ": {
+        "code": "GQ",
+        "code_alpha3": "GNQ",
+        "flag": "https://flagcdn.com/w320/gq.png",
+        "phone_code": "+240",
+        "phone_codes": [
+            "+240"
+        ],
+        "en": {
+            "name": "Equatorial Guinea"
+        },
+        "fr": {
+            "name": "Guinée équatoriale"
+        }
+    },
+    "GR": {
+        "code": "GR",
+        "code_alpha3": "GRC",
+        "flag": "https://flagcdn.com/w320/gr.png",
+        "phone_code": "+30",
+        "phone_codes": [
+            "+30"
+        ],
+        "en": {
+            "name": "Greece"
+        },
+        "fr": {
+            "name": "Grèce"
+        }
+    },
+    "GS": {
+        "code": "GS",
+        "code_alpha3": "SGS",
+        "flag": "https://flagcdn.com/w320/gs.png",
+        "phone_code": "+500",
+        "phone_codes": [
+            "+500"
+        ],
+        "en": {
+            "name": "South Georgia & South Sandwich Islands"
+        },
+        "fr": {
+            "name": "Géorgie du Sud-et-les Îles Sandwich du Sud"
+        }
+    },
+    "GT": {
+        "code": "GT",
+        "code_alpha3": "GTM",
+        "flag": "https://flagcdn.com/w320/gt.png",
+        "phone_code": "+502",
+        "phone_codes": [
+            "+502"
+        ],
+        "en": {
+            "name": "Guatemala"
+        },
+        "fr": {
+            "name": "Guatemala"
+        }
+    },
+    "GU": {
+        "code": "GU",
+        "code_alpha3": "GUM",
+        "flag": "https://flagcdn.com/w320/gu.png",
+        "phone_code": "+1671",
+        "phone_codes": [
+            "+1671"
+        ],
+        "en": {
+            "name": "Guam"
+        },
+        "fr": {
+            "name": "Guam"
+        }
+    },
+    "GW": {
+        "code": "GW",
+        "code_alpha3": "GNB",
+        "flag": "https://flagcdn.com/w320/gw.png",
+        "phone_code": "+245",
+        "phone_codes": [
+            "+245"
+        ],
+        "en": {
+            "name": "Guinea-Bissau"
+        },
+        "fr": {
+            "name": "Guinée-Bissau"
+        }
+    },
+    "GY": {
+        "code": "GY",
+        "code_alpha3": "GUY",
+        "flag": "https://flagcdn.com/w320/gy.png",
+        "phone_code": "+592",
+        "phone_codes": [
+            "+592"
+        ],
+        "en": {
+            "name": "Guyana"
+        },
+        "fr": {
+            "name": "Guyana"
+        }
+    },
+    "HK": {
+        "code": "HK",
+        "code_alpha3": "HKG",
+        "flag": "https://flagcdn.com/w320/hk.png",
+        "phone_code": "+852",
+        "phone_codes": [
+            "+852"
+        ],
+        "en": {
+            "name": "Hong Kong SAR China"
+        },
+        "fr": {
+            "name": "R.A.S. chinoise de Hong Kong"
+        }
+    },
+    "HM": {
+        "code": "HM",
+        "code_alpha3": "HMD",
+        "flag": "https://flagcdn.com/w320/hm.png",
+        "phone_code": null,
+        "phone_codes": [],
+        "en": {
+            "name": "Heard & McDonald Islands"
+        },
+        "fr": {
+            "name": "Îles Heard-et-MacDonald"
+        }
+    },
+    "HN": {
+        "code": "HN",
+        "code_alpha3": "HND",
+        "flag": "https://flagcdn.com/w320/hn.png",
+        "phone_code": "+504",
+        "phone_codes": [
+            "+504"
+        ],
+        "en": {
+            "name": "Honduras"
+        },
+        "fr": {
+            "name": "Honduras"
+        }
+    },
+    "HR": {
+        "code": "HR",
+        "code_alpha3": "HRV",
+        "flag": "https://flagcdn.com/w320/hr.png",
+        "phone_code": "+385",
+        "phone_codes": [
+            "+385"
+        ],
+        "en": {
+            "name": "Croatia"
+        },
+        "fr": {
+            "name": "Croatie"
+        }
+    },
+    "HT": {
+        "code": "HT",
+        "code_alpha3": "HTI",
+        "flag": "https://flagcdn.com/w320/ht.png",
+        "phone_code": "+509",
+        "phone_codes": [
+            "+509"
+        ],
+        "en": {
+            "name": "Haiti"
+        },
+        "fr": {
+            "name": "Haïti"
+        }
+    },
+    "HU": {
+        "code": "HU",
+        "code_alpha3": "HUN",
+        "flag": "https://flagcdn.com/w320/hu.png",
+        "phone_code": "+36",
+        "phone_codes": [
+            "+36"
+        ],
+        "en": {
+            "name": "Hungary"
+        },
+        "fr": {
+            "name": "Hongrie"
+        }
+    },
+    "ID": {
+        "code": "ID",
+        "code_alpha3": "IDN",
+        "flag": "https://flagcdn.com/w320/id.png",
+        "phone_code": "+62",
+        "phone_codes": [
+            "+62"
+        ],
+        "en": {
+            "name": "Indonesia"
+        },
+        "fr": {
+            "name": "Indonésie"
+        }
+    },
+    "IE": {
+        "code": "IE",
+        "code_alpha3": "IRL",
+        "flag": "https://flagcdn.com/w320/ie.png",
+        "phone_code": "+353",
+        "phone_codes": [
+            "+353"
+        ],
+        "en": {
+            "name": "Ireland"
+        },
+        "fr": {
+            "name": "Irlande"
+        }
+    },
+    "IL": {
+        "code": "IL",
+        "code_alpha3": "ISR",
+        "flag": "https://flagcdn.com/w320/il.png",
+        "phone_code": "+972",
+        "phone_codes": [
+            "+972"
+        ],
+        "en": {
+            "name": "Israel"
+        },
+        "fr": {
+            "name": "Israël"
+        }
+    },
+    "IM": {
+        "code": "IM",
+        "code_alpha3": "IMN",
+        "flag": "https://flagcdn.com/w320/im.png",
+        "phone_code": "+44",
+        "phone_codes": [
+            "+44"
+        ],
+        "en": {
+            "name": "Isle of Man"
+        },
+        "fr": {
+            "name": "Île de Man"
+        }
+    },
+    "IN": {
+        "code": "IN",
+        "code_alpha3": "IND",
+        "flag": "https://flagcdn.com/w320/in.png",
+        "phone_code": "+91",
+        "phone_codes": [
+            "+91"
+        ],
+        "en": {
+            "name": "India"
+        },
+        "fr": {
+            "name": "Inde"
+        }
+    },
+    "IO": {
+        "code": "IO",
+        "code_alpha3": "IOT",
+        "flag": "https://flagcdn.com/w320/io.png",
+        "phone_code": "+246",
+        "phone_codes": [
+            "+246"
+        ],
+        "en": {
+            "name": "British Indian Ocean Territory"
+        },
+        "fr": {
+            "name": "Territoire britannique de l’océan Indien"
+        }
+    },
+    "IQ": {
+        "code": "IQ",
+        "code_alpha3": "IRQ",
+        "flag": "https://flagcdn.com/w320/iq.png",
+        "phone_code": "+964",
+        "phone_codes": [
+            "+964"
+        ],
+        "en": {
+            "name": "Iraq"
+        },
+        "fr": {
+            "name": "Irak"
+        }
+    },
+    "IR": {
+        "code": "IR",
+        "code_alpha3": "IRN",
+        "flag": "https://flagcdn.com/w320/ir.png",
+        "phone_code": "+98",
+        "phone_codes": [
+            "+98"
+        ],
+        "en": {
+            "name": "Iran"
+        },
+        "fr": {
+            "name": "Iran"
+        }
+    },
+    "IS": {
+        "code": "IS",
+        "code_alpha3": "ISL",
+        "flag": "https://flagcdn.com/w320/is.png",
+        "phone_code": "+354",
+        "phone_codes": [
+            "+354"
+        ],
+        "en": {
+            "name": "Iceland"
+        },
+        "fr": {
+            "name": "Islande"
+        }
+    },
+    "IT": {
+        "code": "IT",
+        "code_alpha3": "ITA",
+        "flag": "https://flagcdn.com/w320/it.png",
+        "phone_code": "+39",
+        "phone_codes": [
+            "+39"
+        ],
+        "en": {
+            "name": "Italy"
+        },
+        "fr": {
+            "name": "Italie"
+        }
+    },
+    "JE": {
+        "code": "JE",
+        "code_alpha3": "JEY",
+        "flag": "https://flagcdn.com/w320/je.png",
+        "phone_code": "+44",
+        "phone_codes": [
+            "+44"
+        ],
+        "en": {
+            "name": "Jersey"
+        },
+        "fr": {
+            "name": "Jersey"
+        }
+    },
+    "JM": {
+        "code": "JM",
+        "code_alpha3": "JAM",
+        "flag": "https://flagcdn.com/w320/jm.png",
+        "phone_code": "+1876",
+        "phone_codes": [
+            "+1876",
+            "+1658"
+        ],
+        "en": {
+            "name": "Jamaica"
+        },
+        "fr": {
+            "name": "Jamaïque"
+        }
+    },
+    "JO": {
+        "code": "JO",
+        "code_alpha3": "JOR",
+        "flag": "https://flagcdn.com/w320/jo.png",
+        "phone_code": "+962",
+        "phone_codes": [
+            "+962"
+        ],
+        "en": {
+            "name": "Jordan"
+        },
+        "fr": {
+            "name": "Jordanie"
+        }
+    },
+    "JP": {
+        "code": "JP",
+        "code_alpha3": "JPN",
+        "flag": "https://flagcdn.com/w320/jp.png",
+        "phone_code": "+81",
+        "phone_codes": [
+            "+81"
+        ],
+        "en": {
+            "name": "Japan"
+        },
+        "fr": {
+            "name": "Japon"
+        }
+    },
+    "KE": {
+        "code": "KE",
+        "code_alpha3": "KEN",
+        "flag": "https://flagcdn.com/w320/ke.png",
+        "phone_code": "+254",
+        "phone_codes": [
+            "+254"
+        ],
+        "en": {
+            "name": "Kenya"
+        },
+        "fr": {
+            "name": "Kenya"
+        }
+    },
+    "KG": {
+        "code": "KG",
+        "code_alpha3": "KGZ",
+        "flag": "https://flagcdn.com/w320/kg.png",
+        "phone_code": "+996",
+        "phone_codes": [
+            "+996"
+        ],
+        "en": {
+            "name": "Kyrgyzstan"
+        },
+        "fr": {
+            "name": "Kirghizstan"
+        }
+    },
+    "KH": {
+        "code": "KH",
+        "code_alpha3": "KHM",
+        "flag": "https://flagcdn.com/w320/kh.png",
+        "phone_code": "+855",
+        "phone_codes": [
+            "+855"
+        ],
+        "en": {
+            "name": "Cambodia"
+        },
+        "fr": {
+            "name": "Cambodge"
+        }
+    },
+    "KI": {
+        "code": "KI",
+        "code_alpha3": "KIR",
+        "flag": "https://flagcdn.com/w320/ki.png",
+        "phone_code": "+686",
+        "phone_codes": [
+            "+686"
+        ],
+        "en": {
+            "name": "Kiribati"
+        },
+        "fr": {
+            "name": "Kiribati"
+        }
+    },
+    "KM": {
+        "code": "KM",
+        "code_alpha3": "COM",
+        "flag": "https://flagcdn.com/w320/km.png",
+        "phone_code": "+269",
+        "phone_codes": [
+            "+269"
+        ],
+        "en": {
+            "name": "Comoros"
+        },
+        "fr": {
+            "name": "Comores"
+        }
+    },
+    "KN": {
+        "code": "KN",
+        "code_alpha3": "KNA",
+        "flag": "https://flagcdn.com/w320/kn.png",
+        "phone_code": "+1869",
+        "phone_codes": [
+            "+1869"
+        ],
+        "en": {
+            "name": "St. Kitts & Nevis"
+        },
+        "fr": {
+            "name": "Saint-Christophe-et-Niévès"
+        }
+    },
+    "KP": {
+        "code": "KP",
+        "code_alpha3": "PRK",
+        "flag": "https://flagcdn.com/w320/kp.png",
+        "phone_code": "+850",
+        "phone_codes": [
+            "+850"
+        ],
+        "en": {
+            "name": "North Korea"
+        },
+        "fr": {
+            "name": "Corée du Nord"
+        }
+    },
+    "KR": {
+        "code": "KR",
+        "code_alpha3": "KOR",
+        "flag": "https://flagcdn.com/w320/kr.png",
+        "phone_code": "+82",
+        "phone_codes": [
+            "+82"
+        ],
+        "en": {
+            "name": "South Korea"
+        },
+        "fr": {
+            "name": "Corée du Sud"
+        }
+    },
+    "KW": {
+        "code": "KW",
+        "code_alpha3": "KWT",
+        "flag": "https://flagcdn.com/w320/kw.png",
+        "phone_code": "+965",
+        "phone_codes": [
+            "+965"
+        ],
+        "en": {
+            "name": "Kuwait"
+        },
+        "fr": {
+            "name": "Koweït"
+        }
+    },
+    "KY": {
+        "code": "KY",
+        "code_alpha3": "CYM",
+        "flag": "https://flagcdn.com/w320/ky.png",
+        "phone_code": "+1345",
+        "phone_codes": [
+            "+1345"
+        ],
+        "en": {
+            "name": "Cayman Islands"
+        },
+        "fr": {
+            "name": "Îles Caïmans"
+        }
+    },
+    "KZ": {
+        "code": "KZ",
+        "code_alpha3": "KAZ",
+        "flag": "https://flagcdn.com/w320/kz.png",
+        "phone_code": "+7",
+        "phone_codes": [
+            "+7"
+        ],
+        "en": {
+            "name": "Kazakhstan"
+        },
+        "fr": {
+            "name": "Kazakhstan"
+        }
+    },
+    "LA": {
+        "code": "LA",
+        "code_alpha3": "LAO",
+        "flag": "https://flagcdn.com/w320/la.png",
+        "phone_code": "+856",
+        "phone_codes": [
+            "+856"
+        ],
+        "en": {
+            "name": "Laos"
+        },
+        "fr": {
+            "name": "Laos"
+        }
+    },
+    "LB": {
+        "code": "LB",
+        "code_alpha3": "LBN",
+        "flag": "https://flagcdn.com/w320/lb.png",
+        "phone_code": "+961",
+        "phone_codes": [
+            "+961"
+        ],
+        "en": {
+            "name": "Lebanon"
+        },
+        "fr": {
+            "name": "Liban"
+        }
+    },
+    "LC": {
+        "code": "LC",
+        "code_alpha3": "LCA",
+        "flag": "https://flagcdn.com/w320/lc.png",
+        "phone_code": "+1758",
+        "phone_codes": [
+            "+1758"
+        ],
+        "en": {
+            "name": "St. Lucia"
+        },
+        "fr": {
+            "name": "Sainte-Lucie"
+        }
+    },
+    "LI": {
+        "code": "LI",
+        "code_alpha3": "LIE",
+        "flag": "https://flagcdn.com/w320/li.png",
+        "phone_code": "+423",
+        "phone_codes": [
+            "+423"
+        ],
+        "en": {
+            "name": "Liechtenstein"
+        },
+        "fr": {
+            "name": "Liechtenstein"
+        }
+    },
+    "LK": {
+        "code": "LK",
+        "code_alpha3": "LKA",
+        "flag": "https://flagcdn.com/w320/lk.png",
+        "phone_code": "+94",
+        "phone_codes": [
+            "+94"
+        ],
+        "en": {
+            "name": "Sri Lanka"
+        },
+        "fr": {
+            "name": "Sri Lanka"
+        }
+    },
+    "LR": {
+        "code": "LR",
+        "code_alpha3": "LBR",
+        "flag": "https://flagcdn.com/w320/lr.png",
+        "phone_code": "+231",
+        "phone_codes": [
+            "+231"
+        ],
+        "en": {
+            "name": "Liberia"
+        },
+        "fr": {
+            "name": "Liberia"
+        }
+    },
+    "LS": {
+        "code": "LS",
+        "code_alpha3": "LSO",
+        "flag": "https://flagcdn.com/w320/ls.png",
+        "phone_code": "+266",
+        "phone_codes": [
+            "+266"
+        ],
+        "en": {
+            "name": "Lesotho"
+        },
+        "fr": {
+            "name": "Lesotho"
+        }
+    },
+    "LT": {
+        "code": "LT",
+        "code_alpha3": "LTU",
+        "flag": "https://flagcdn.com/w320/lt.png",
+        "phone_code": "+370",
+        "phone_codes": [
+            "+370"
+        ],
+        "en": {
+            "name": "Lithuania"
+        },
+        "fr": {
+            "name": "Lituanie"
+        }
+    },
+    "LU": {
+        "code": "LU",
+        "code_alpha3": "LUX",
+        "flag": "https://flagcdn.com/w320/lu.png",
+        "phone_code": "+352",
+        "phone_codes": [
+            "+352"
+        ],
+        "en": {
+            "name": "Luxembourg"
+        },
+        "fr": {
+            "name": "Luxembourg"
+        }
+    },
+    "LV": {
+        "code": "LV",
+        "code_alpha3": "LVA",
+        "flag": "https://flagcdn.com/w320/lv.png",
+        "phone_code": "+371",
+        "phone_codes": [
+            "+371"
+        ],
+        "en": {
+            "name": "Latvia"
+        },
+        "fr": {
+            "name": "Lettonie"
+        }
+    },
+    "LY": {
+        "code": "LY",
+        "code_alpha3": "LBY",
+        "flag": "https://flagcdn.com/w320/ly.png",
+        "phone_code": "+218",
+        "phone_codes": [
+            "+218"
+        ],
+        "en": {
+            "name": "Libya"
+        },
+        "fr": {
+            "name": "Libye"
+        }
+    },
+    "MA": {
+        "code": "MA",
+        "code_alpha3": "MAR",
+        "flag": "https://flagcdn.com/w320/ma.png",
+        "phone_code": "+212",
+        "phone_codes": [
+            "+212"
+        ],
+        "en": {
+            "name": "Morocco"
+        },
+        "fr": {
+            "name": "Maroc"
+        }
+    },
+    "MC": {
+        "code": "MC",
+        "code_alpha3": "MCO",
+        "flag": "https://flagcdn.com/w320/mc.png",
+        "phone_code": "+377",
+        "phone_codes": [
+            "+377"
+        ],
+        "en": {
+            "name": "Monaco"
+        },
+        "fr": {
+            "name": "Monaco"
+        }
+    },
+    "MD": {
+        "code": "MD",
+        "code_alpha3": "MDA",
+        "flag": "https://flagcdn.com/w320/md.png",
+        "phone_code": "+373",
+        "phone_codes": [
+            "+373"
+        ],
+        "en": {
+            "name": "Moldova"
+        },
+        "fr": {
+            "name": "Moldavie"
+        }
+    },
+    "ME": {
+        "code": "ME",
+        "code_alpha3": "MNE",
+        "flag": "https://flagcdn.com/w320/me.png",
+        "phone_code": "+382",
+        "phone_codes": [
+            "+382"
+        ],
+        "en": {
+            "name": "Montenegro"
+        },
+        "fr": {
+            "name": "Monténégro"
+        }
+    },
+    "MF": {
+        "code": "MF",
+        "code_alpha3": "MAF",
+        "flag": "https://flagcdn.com/w320/mf.png",
+        "phone_code": "+590",
+        "phone_codes": [
+            "+590"
+        ],
+        "en": {
+            "name": "St. Martin"
+        },
+        "fr": {
+            "name": "Saint-Martin"
+        }
+    },
+    "MG": {
+        "code": "MG",
+        "code_alpha3": "MDG",
+        "flag": "https://flagcdn.com/w320/mg.png",
+        "phone_code": "+261",
+        "phone_codes": [
+            "+261"
+        ],
+        "en": {
+            "name": "Madagascar"
+        },
+        "fr": {
+            "name": "Madagascar"
+        }
+    },
+    "MH": {
+        "code": "MH",
+        "code_alpha3": "MHL",
+        "flag": "https://flagcdn.com/w320/mh.png",
+        "phone_code": "+692",
+        "phone_codes": [
+            "+692"
+        ],
+        "en": {
+            "name": "Marshall Islands"
+        },
+        "fr": {
+            "name": "Îles Marshall"
+        }
+    },
+    "MK": {
+        "code": "MK",
+        "code_alpha3": "MKD",
+        "flag": "https://flagcdn.com/w320/mk.png",
+        "phone_code": "+389",
+        "phone_codes": [
+            "+389"
+        ],
+        "en": {
+            "name": "North Macedonia"
+        },
+        "fr": {
+            "name": "Macédoine du Nord"
+        }
+    },
+    "ML": {
+        "code": "ML",
+        "code_alpha3": "MLI",
+        "flag": "https://flagcdn.com/w320/ml.png",
+        "phone_code": "+223",
+        "phone_codes": [
+            "+223"
+        ],
+        "en": {
+            "name": "Mali"
+        },
+        "fr": {
+            "name": "Mali"
+        }
+    },
+    "MM": {
+        "code": "MM",
+        "code_alpha3": "MMR",
+        "flag": "https://flagcdn.com/w320/mm.png",
+        "phone_code": "+95",
+        "phone_codes": [
+            "+95"
+        ],
+        "en": {
+            "name": "Myanmar (Burma)"
+        },
+        "fr": {
+            "name": "Myanmar (Birmanie)"
+        }
+    },
+    "MN": {
+        "code": "MN",
+        "code_alpha3": "MNG",
+        "flag": "https://flagcdn.com/w320/mn.png",
+        "phone_code": "+976",
+        "phone_codes": [
+            "+976"
+        ],
+        "en": {
+            "name": "Mongolia"
+        },
+        "fr": {
+            "name": "Mongolie"
+        }
+    },
+    "MO": {
+        "code": "MO",
+        "code_alpha3": "MAC",
+        "flag": "https://flagcdn.com/w320/mo.png",
+        "phone_code": "+853",
+        "phone_codes": [
+            "+853"
+        ],
+        "en": {
+            "name": "Macao SAR China"
+        },
+        "fr": {
+            "name": "R.A.S. chinoise de Macao"
+        }
+    },
+    "MP": {
+        "code": "MP",
+        "code_alpha3": "MNP",
+        "flag": "https://flagcdn.com/w320/mp.png",
+        "phone_code": "+1670",
+        "phone_codes": [
+            "+1670"
+        ],
+        "en": {
+            "name": "Northern Mariana Islands"
+        },
+        "fr": {
+            "name": "Îles Mariannes du Nord"
+        }
+    },
+    "MQ": {
+        "code": "MQ",
+        "code_alpha3": "MTQ",
+        "flag": "https://flagcdn.com/w320/mq.png",
+        "phone_code": "+596",
+        "phone_codes": [
+            "+596"
+        ],
+        "en": {
+            "name": "Martinique"
+        },
+        "fr": {
+            "name": "Martinique"
+        }
+    },
+    "MR": {
+        "code": "MR",
+        "code_alpha3": "MRT",
+        "flag": "https://flagcdn.com/w320/mr.png",
+        "phone_code": "+222",
+        "phone_codes": [
+            "+222"
+        ],
+        "en": {
+            "name": "Mauritania"
+        },
+        "fr": {
+            "name": "Mauritanie"
+        }
+    },
+    "MS": {
+        "code": "MS",
+        "code_alpha3": "MSR",
+        "flag": "https://flagcdn.com/w320/ms.png",
+        "phone_code": "+1664",
+        "phone_codes": [
+            "+1664"
+        ],
+        "en": {
+            "name": "Montserrat"
+        },
+        "fr": {
+            "name": "Montserrat"
+        }
+    },
+    "MT": {
+        "code": "MT",
+        "code_alpha3": "MLT",
+        "flag": "https://flagcdn.com/w320/mt.png",
+        "phone_code": "+356",
+        "phone_codes": [
+            "+356"
+        ],
+        "en": {
+            "name": "Malta"
+        },
+        "fr": {
+            "name": "Malte"
+        }
+    },
+    "MU": {
+        "code": "MU",
+        "code_alpha3": "MUS",
+        "flag": "https://flagcdn.com/w320/mu.png",
+        "phone_code": "+230",
+        "phone_codes": [
+            "+230"
+        ],
+        "en": {
+            "name": "Mauritius"
+        },
+        "fr": {
+            "name": "Maurice"
+        }
+    },
+    "MV": {
+        "code": "MV",
+        "code_alpha3": "MDV",
+        "flag": "https://flagcdn.com/w320/mv.png",
+        "phone_code": "+960",
+        "phone_codes": [
+            "+960"
+        ],
+        "en": {
+            "name": "Maldives"
+        },
+        "fr": {
+            "name": "Maldives"
+        }
+    },
+    "MW": {
+        "code": "MW",
+        "code_alpha3": "MWI",
+        "flag": "https://flagcdn.com/w320/mw.png",
+        "phone_code": "+265",
+        "phone_codes": [
+            "+265"
+        ],
+        "en": {
+            "name": "Malawi"
+        },
+        "fr": {
+            "name": "Malawi"
+        }
+    },
+    "MX": {
+        "code": "MX",
+        "code_alpha3": "MEX",
+        "flag": "https://flagcdn.com/w320/mx.png",
+        "phone_code": "+52",
+        "phone_codes": [
+            "+52"
+        ],
+        "en": {
+            "name": "Mexico"
+        },
+        "fr": {
+            "name": "Mexique"
+        }
+    },
+    "MY": {
+        "code": "MY",
+        "code_alpha3": "MYS",
+        "flag": "https://flagcdn.com/w320/my.png",
+        "phone_code": "+60",
+        "phone_codes": [
+            "+60"
+        ],
+        "en": {
+            "name": "Malaysia"
+        },
+        "fr": {
+            "name": "Malaisie"
+        }
+    },
+    "MZ": {
+        "code": "MZ",
+        "code_alpha3": "MOZ",
+        "flag": "https://flagcdn.com/w320/mz.png",
+        "phone_code": "+258",
+        "phone_codes": [
+            "+258"
+        ],
+        "en": {
+            "name": "Mozambique"
+        },
+        "fr": {
+            "name": "Mozambique"
+        }
+    },
+    "NA": {
+        "code": "NA",
+        "code_alpha3": "NAM",
+        "flag": "https://flagcdn.com/w320/na.png",
+        "phone_code": "+264",
+        "phone_codes": [
+            "+264"
+        ],
+        "en": {
+            "name": "Namibia"
+        },
+        "fr": {
+            "name": "Namibie"
+        }
+    },
+    "NC": {
+        "code": "NC",
+        "code_alpha3": "NCL",
+        "flag": "https://flagcdn.com/w320/nc.png",
+        "phone_code": "+687",
+        "phone_codes": [
+            "+687"
+        ],
+        "en": {
+            "name": "New Caledonia"
+        },
+        "fr": {
+            "name": "Nouvelle-Calédonie"
+        }
+    },
+    "NE": {
+        "code": "NE",
+        "code_alpha3": "NER",
+        "flag": "https://flagcdn.com/w320/ne.png",
+        "phone_code": "+227",
+        "phone_codes": [
+            "+227"
+        ],
+        "en": {
+            "name": "Niger"
+        },
+        "fr": {
+            "name": "Niger"
+        }
+    },
+    "NF": {
+        "code": "NF",
+        "code_alpha3": "NFK",
+        "flag": "https://flagcdn.com/w320/nf.png",
+        "phone_code": "+672",
+        "phone_codes": [
+            "+672"
+        ],
+        "en": {
+            "name": "Norfolk Island"
+        },
+        "fr": {
+            "name": "Île Norfolk"
+        }
+    },
+    "NG": {
+        "code": "NG",
+        "code_alpha3": "NGA",
+        "flag": "https://flagcdn.com/w320/ng.png",
+        "phone_code": "+234",
+        "phone_codes": [
+            "+234"
+        ],
+        "en": {
+            "name": "Nigeria"
+        },
+        "fr": {
+            "name": "Nigeria"
+        }
+    },
+    "NI": {
+        "code": "NI",
+        "code_alpha3": "NIC",
+        "flag": "https://flagcdn.com/w320/ni.png",
+        "phone_code": "+505",
+        "phone_codes": [
+            "+505"
+        ],
+        "en": {
+            "name": "Nicaragua"
+        },
+        "fr": {
+            "name": "Nicaragua"
+        }
+    },
+    "NL": {
+        "code": "NL",
+        "code_alpha3": "NLD",
+        "flag": "https://flagcdn.com/w320/nl.png",
+        "phone_code": "+31",
+        "phone_codes": [
+            "+31"
+        ],
+        "en": {
+            "name": "Netherlands"
+        },
+        "fr": {
+            "name": "Pays-Bas"
+        }
+    },
+    "NO": {
+        "code": "NO",
+        "code_alpha3": "NOR",
+        "flag": "https://flagcdn.com/w320/no.png",
+        "phone_code": "+47",
+        "phone_codes": [
+            "+47"
+        ],
+        "en": {
+            "name": "Norway"
+        },
+        "fr": {
+            "name": "Norvège"
+        }
+    },
+    "NP": {
+        "code": "NP",
+        "code_alpha3": "NPL",
+        "flag": "https://flagcdn.com/w320/np.png",
+        "phone_code": "+977",
+        "phone_codes": [
+            "+977"
+        ],
+        "en": {
+            "name": "Nepal"
+        },
+        "fr": {
+            "name": "Népal"
+        }
+    },
+    "NR": {
+        "code": "NR",
+        "code_alpha3": "NRU",
+        "flag": "https://flagcdn.com/w320/nr.png",
+        "phone_code": "+674",
+        "phone_codes": [
+            "+674"
+        ],
+        "en": {
+            "name": "Nauru"
+        },
+        "fr": {
+            "name": "Nauru"
+        }
+    },
+    "NU": {
+        "code": "NU",
+        "code_alpha3": "NIU",
+        "flag": "https://flagcdn.com/w320/nu.png",
+        "phone_code": "+683",
+        "phone_codes": [
+            "+683"
+        ],
+        "en": {
+            "name": "Niue"
+        },
+        "fr": {
+            "name": "Niue"
+        }
+    },
+    "NZ": {
+        "code": "NZ",
+        "code_alpha3": "NZL",
+        "flag": "https://flagcdn.com/w320/nz.png",
+        "phone_code": "+64",
+        "phone_codes": [
+            "+64"
+        ],
+        "en": {
+            "name": "New Zealand"
+        },
+        "fr": {
+            "name": "Nouvelle-Zélande"
+        }
+    },
+    "OM": {
+        "code": "OM",
+        "code_alpha3": "OMN",
+        "flag": "https://flagcdn.com/w320/om.png",
+        "phone_code": "+968",
+        "phone_codes": [
+            "+968"
+        ],
+        "en": {
+            "name": "Oman"
+        },
+        "fr": {
+            "name": "Oman"
+        }
+    },
+    "PA": {
+        "code": "PA",
+        "code_alpha3": "PAN",
+        "flag": "https://flagcdn.com/w320/pa.png",
+        "phone_code": "+507",
+        "phone_codes": [
+            "+507"
+        ],
+        "en": {
+            "name": "Panama"
+        },
+        "fr": {
+            "name": "Panama"
+        }
+    },
+    "PE": {
+        "code": "PE",
+        "code_alpha3": "PER",
+        "flag": "https://flagcdn.com/w320/pe.png",
+        "phone_code": "+51",
+        "phone_codes": [
+            "+51"
+        ],
+        "en": {
+            "name": "Peru"
+        },
+        "fr": {
+            "name": "Pérou"
+        }
+    },
+    "PF": {
+        "code": "PF",
+        "code_alpha3": "PYF",
+        "flag": "https://flagcdn.com/w320/pf.png",
+        "phone_code": "+689",
+        "phone_codes": [
+            "+689"
+        ],
+        "en": {
+            "name": "French Polynesia"
+        },
+        "fr": {
+            "name": "Polynésie française"
+        }
+    },
+    "PG": {
+        "code": "PG",
+        "code_alpha3": "PNG",
+        "flag": "https://flagcdn.com/w320/pg.png",
+        "phone_code": "+675",
+        "phone_codes": [
+            "+675"
+        ],
+        "en": {
+            "name": "Papua New Guinea"
+        },
+        "fr": {
+            "name": "Papouasie-Nouvelle-Guinée"
+        }
+    },
+    "PH": {
+        "code": "PH",
+        "code_alpha3": "PHL",
+        "flag": "https://flagcdn.com/w320/ph.png",
+        "phone_code": "+63",
+        "phone_codes": [
+            "+63"
+        ],
+        "en": {
+            "name": "Philippines"
+        },
+        "fr": {
+            "name": "Philippines"
+        }
+    },
+    "PK": {
+        "code": "PK",
+        "code_alpha3": "PAK",
+        "flag": "https://flagcdn.com/w320/pk.png",
+        "phone_code": "+92",
+        "phone_codes": [
+            "+92"
+        ],
+        "en": {
+            "name": "Pakistan"
+        },
+        "fr": {
+            "name": "Pakistan"
+        }
+    },
+    "PL": {
+        "code": "PL",
+        "code_alpha3": "POL",
+        "flag": "https://flagcdn.com/w320/pl.png",
+        "phone_code": "+48",
+        "phone_codes": [
+            "+48"
+        ],
+        "en": {
+            "name": "Poland"
+        },
+        "fr": {
+            "name": "Pologne"
+        }
+    },
+    "PM": {
+        "code": "PM",
+        "code_alpha3": "SPM",
+        "flag": "https://flagcdn.com/w320/pm.png",
+        "phone_code": "+508",
+        "phone_codes": [
+            "+508"
+        ],
+        "en": {
+            "name": "St. Pierre & Miquelon"
+        },
+        "fr": {
+            "name": "Saint-Pierre-et-Miquelon"
+        }
+    },
+    "PN": {
+        "code": "PN",
+        "code_alpha3": "PCN",
+        "flag": "https://flagcdn.com/w320/pn.png",
+        "phone_code": "+64",
+        "phone_codes": [
+            "+64"
+        ],
+        "en": {
+            "name": "Pitcairn Islands"
+        },
+        "fr": {
+            "name": "Îles Pitcairn"
+        }
+    },
+    "PR": {
+        "code": "PR",
+        "code_alpha3": "PRI",
+        "flag": "https://flagcdn.com/w320/pr.png",
+        "phone_code": "+1787",
+        "phone_codes": [
+            "+1787",
+            "+1939"
+        ],
+        "en": {
+            "name": "Puerto Rico"
+        },
+        "fr": {
+            "name": "Porto Rico"
+        }
+    },
+    "PS": {
+        "code": "PS",
+        "code_alpha3": "PSE",
+        "flag": "https://flagcdn.com/w320/ps.png",
+        "phone_code": "+970",
+        "phone_codes": [
+            "+970"
+        ],
+        "en": {
+            "name": "Palestinian Territories"
+        },
+        "fr": {
+            "name": "Territoires palestiniens"
+        }
+    },
+    "PT": {
+        "code": "PT",
+        "code_alpha3": "PRT",
+        "flag": "https://flagcdn.com/w320/pt.png",
+        "phone_code": "+351",
+        "phone_codes": [
+            "+351"
+        ],
+        "en": {
+            "name": "Portugal"
+        },
+        "fr": {
+            "name": "Portugal"
+        }
+    },
+    "PW": {
+        "code": "PW",
+        "code_alpha3": "PLW",
+        "flag": "https://flagcdn.com/w320/pw.png",
+        "phone_code": "+680",
+        "phone_codes": [
+            "+680"
+        ],
+        "en": {
+            "name": "Palau"
+        },
+        "fr": {
+            "name": "Palaos"
+        }
+    },
+    "PY": {
+        "code": "PY",
+        "code_alpha3": "PRY",
+        "flag": "https://flagcdn.com/w320/py.png",
+        "phone_code": "+595",
+        "phone_codes": [
+            "+595"
+        ],
+        "en": {
+            "name": "Paraguay"
+        },
+        "fr": {
+            "name": "Paraguay"
+        }
+    },
+    "QA": {
+        "code": "QA",
+        "code_alpha3": "QAT",
+        "flag": "https://flagcdn.com/w320/qa.png",
+        "phone_code": "+974",
+        "phone_codes": [
+            "+974"
+        ],
+        "en": {
+            "name": "Qatar"
+        },
+        "fr": {
+            "name": "Qatar"
+        }
+    },
+    "RE": {
+        "code": "RE",
+        "code_alpha3": "REU",
+        "flag": "https://flagcdn.com/w320/re.png",
+        "phone_code": "+262",
+        "phone_codes": [
+            "+262"
+        ],
+        "en": {
+            "name": "Réunion"
+        },
+        "fr": {
+            "name": "La Réunion"
+        }
+    },
+    "RO": {
+        "code": "RO",
+        "code_alpha3": "ROU",
+        "flag": "https://flagcdn.com/w320/ro.png",
+        "phone_code": "+40",
+        "phone_codes": [
+            "+40"
+        ],
+        "en": {
+            "name": "Romania"
+        },
+        "fr": {
+            "name": "Roumanie"
+        }
+    },
+    "RS": {
+        "code": "RS",
+        "code_alpha3": "SRB",
+        "flag": "https://flagcdn.com/w320/rs.png",
+        "phone_code": "+381",
+        "phone_codes": [
+            "+381"
+        ],
+        "en": {
+            "name": "Serbia"
+        },
+        "fr": {
+            "name": "Serbie"
+        }
+    },
+    "RU": {
+        "code": "RU",
+        "code_alpha3": "RUS",
+        "flag": "https://flagcdn.com/w320/ru.png",
+        "phone_code": "+7",
+        "phone_codes": [
+            "+7"
+        ],
+        "en": {
+            "name": "Russia"
+        },
+        "fr": {
+            "name": "Russie"
+        }
+    },
+    "RW": {
+        "code": "RW",
+        "code_alpha3": "RWA",
+        "flag": "https://flagcdn.com/w320/rw.png",
+        "phone_code": "+250",
+        "phone_codes": [
+            "+250"
+        ],
+        "en": {
+            "name": "Rwanda"
+        },
+        "fr": {
+            "name": "Rwanda"
+        }
+    },
+    "SA": {
+        "code": "SA",
+        "code_alpha3": "SAU",
+        "flag": "https://flagcdn.com/w320/sa.png",
+        "phone_code": "+966",
+        "phone_codes": [
+            "+966"
+        ],
+        "en": {
+            "name": "Saudi Arabia"
+        },
+        "fr": {
+            "name": "Arabie saoudite"
+        }
+    },
+    "SB": {
+        "code": "SB",
+        "code_alpha3": "SLB",
+        "flag": "https://flagcdn.com/w320/sb.png",
+        "phone_code": "+677",
+        "phone_codes": [
+            "+677"
+        ],
+        "en": {
+            "name": "Solomon Islands"
+        },
+        "fr": {
+            "name": "Îles Salomon"
+        }
+    },
+    "SC": {
+        "code": "SC",
+        "code_alpha3": "SYC",
+        "flag": "https://flagcdn.com/w320/sc.png",
+        "phone_code": "+248",
+        "phone_codes": [
+            "+248"
+        ],
+        "en": {
+            "name": "Seychelles"
+        },
+        "fr": {
+            "name": "Seychelles"
+        }
+    },
+    "SD": {
+        "code": "SD",
+        "code_alpha3": "SDN",
+        "flag": "https://flagcdn.com/w320/sd.png",
+        "phone_code": "+249",
+        "phone_codes": [
+            "+249"
+        ],
+        "en": {
+            "name": "Sudan"
+        },
+        "fr": {
+            "name": "Soudan"
+        }
+    },
+    "SE": {
+        "code": "SE",
+        "code_alpha3": "SWE",
+        "flag": "https://flagcdn.com/w320/se.png",
+        "phone_code": "+46",
+        "phone_codes": [
+            "+46"
+        ],
+        "en": {
+            "name": "Sweden"
+        },
+        "fr": {
+            "name": "Suède"
+        }
+    },
+    "SG": {
+        "code": "SG",
+        "code_alpha3": "SGP",
+        "flag": "https://flagcdn.com/w320/sg.png",
+        "phone_code": "+65",
+        "phone_codes": [
+            "+65"
+        ],
+        "en": {
+            "name": "Singapore"
+        },
+        "fr": {
+            "name": "Singapour"
+        }
+    },
+    "SH": {
+        "code": "SH",
+        "code_alpha3": "SHN",
+        "flag": "https://flagcdn.com/w320/sh.png",
+        "phone_code": "+290",
+        "phone_codes": [
+            "+290",
+            "+247"
+        ],
+        "en": {
+            "name": "St. Helena"
+        },
+        "fr": {
+            "name": "Sainte-Hélène"
+        }
+    },
+    "SI": {
+        "code": "SI",
+        "code_alpha3": "SVN",
+        "flag": "https://flagcdn.com/w320/si.png",
+        "phone_code": "+386",
+        "phone_codes": [
+            "+386"
+        ],
+        "en": {
+            "name": "Slovenia"
+        },
+        "fr": {
+            "name": "Slovénie"
+        }
+    },
+    "SJ": {
+        "code": "SJ",
+        "code_alpha3": "SJM",
+        "flag": "https://flagcdn.com/w320/sj.png",
+        "phone_code": "+47",
+        "phone_codes": [
+            "+47"
+        ],
+        "en": {
+            "name": "Svalbard & Jan Mayen"
+        },
+        "fr": {
+            "name": "Svalbard et Jan Mayen"
+        }
+    },
+    "SK": {
+        "code": "SK",
+        "code_alpha3": "SVK",
+        "flag": "https://flagcdn.com/w320/sk.png",
+        "phone_code": "+421",
+        "phone_codes": [
+            "+421"
+        ],
+        "en": {
+            "name": "Slovakia"
+        },
+        "fr": {
+            "name": "Slovaquie"
+        }
+    },
+    "SL": {
+        "code": "SL",
+        "code_alpha3": "SLE",
+        "flag": "https://flagcdn.com/w320/sl.png",
+        "phone_code": "+232",
+        "phone_codes": [
+            "+232"
+        ],
+        "en": {
+            "name": "Sierra Leone"
+        },
+        "fr": {
+            "name": "Sierra Leone"
+        }
+    },
+    "SM": {
+        "code": "SM",
+        "code_alpha3": "SMR",
+        "flag": "https://flagcdn.com/w320/sm.png",
+        "phone_code": "+378",
+        "phone_codes": [
+            "+378"
+        ],
+        "en": {
+            "name": "San Marino"
+        },
+        "fr": {
+            "name": "Saint-Marin"
+        }
+    },
+    "SN": {
+        "code": "SN",
+        "code_alpha3": "SEN",
+        "flag": "https://flagcdn.com/w320/sn.png",
+        "phone_code": "+221",
+        "phone_codes": [
+            "+221"
+        ],
+        "en": {
+            "name": "Senegal"
+        },
+        "fr": {
+            "name": "Sénégal"
+        }
+    },
+    "SO": {
+        "code": "SO",
+        "code_alpha3": "SOM",
+        "flag": "https://flagcdn.com/w320/so.png",
+        "phone_code": "+252",
+        "phone_codes": [
+            "+252"
+        ],
+        "en": {
+            "name": "Somalia"
+        },
+        "fr": {
+            "name": "Somalie"
+        }
+    },
+    "SR": {
+        "code": "SR",
+        "code_alpha3": "SUR",
+        "flag": "https://flagcdn.com/w320/sr.png",
+        "phone_code": "+597",
+        "phone_codes": [
+            "+597"
+        ],
+        "en": {
+            "name": "Suriname"
+        },
+        "fr": {
+            "name": "Suriname"
+        }
+    },
+    "SS": {
+        "code": "SS",
+        "code_alpha3": "SSD",
+        "flag": "https://flagcdn.com/w320/ss.png",
+        "phone_code": "+211",
+        "phone_codes": [
+            "+211"
+        ],
+        "en": {
+            "name": "South Sudan"
+        },
+        "fr": {
+            "name": "Soudan du Sud"
+        }
+    },
+    "ST": {
+        "code": "ST",
+        "code_alpha3": "STP",
+        "flag": "https://flagcdn.com/w320/st.png",
+        "phone_code": "+239",
+        "phone_codes": [
+            "+239"
+        ],
+        "en": {
+            "name": "São Tomé & Príncipe"
+        },
+        "fr": {
+            "name": "Sao Tomé-et-Principe"
+        }
+    },
+    "SV": {
+        "code": "SV",
+        "code_alpha3": "SLV",
+        "flag": "https://flagcdn.com/w320/sv.png",
+        "phone_code": "+503",
+        "phone_codes": [
+            "+503"
+        ],
+        "en": {
+            "name": "El Salvador"
+        },
+        "fr": {
+            "name": "Salvador"
+        }
+    },
+    "SX": {
+        "code": "SX",
+        "code_alpha3": "SXM",
+        "flag": "https://flagcdn.com/w320/sx.png",
+        "phone_code": "+1721",
+        "phone_codes": [
+            "+1721"
+        ],
+        "en": {
+            "name": "Sint Maarten"
+        },
+        "fr": {
+            "name": "Saint-Martin (partie néerlandaise)"
+        }
+    },
+    "SY": {
+        "code": "SY",
+        "code_alpha3": "SYR",
+        "flag": "https://flagcdn.com/w320/sy.png",
+        "phone_code": "+963",
+        "phone_codes": [
+            "+963"
+        ],
+        "en": {
+            "name": "Syria"
+        },
+        "fr": {
+            "name": "Syrie"
+        }
+    },
+    "SZ": {
+        "code": "SZ",
+        "code_alpha3": "SWZ",
+        "flag": "https://flagcdn.com/w320/sz.png",
+        "phone_code": "+268",
+        "phone_codes": [
+            "+268"
+        ],
+        "en": {
+            "name": "Eswatini"
+        },
+        "fr": {
+            "name": "Eswatini"
+        }
+    },
+    "TC": {
+        "code": "TC",
+        "code_alpha3": "TCA",
+        "flag": "https://flagcdn.com/w320/tc.png",
+        "phone_code": "+1649",
+        "phone_codes": [
+            "+1649"
+        ],
+        "en": {
+            "name": "Turks & Caicos Islands"
+        },
+        "fr": {
+            "name": "Îles Turques-et-Caïques"
+        }
+    },
+    "TD": {
+        "code": "TD",
+        "code_alpha3": "TCD",
+        "flag": "https://flagcdn.com/w320/td.png",
+        "phone_code": "+235",
+        "phone_codes": [
+            "+235"
+        ],
+        "en": {
+            "name": "Chad"
+        },
+        "fr": {
+            "name": "Tchad"
+        }
+    },
+    "TF": {
+        "code": "TF",
+        "code_alpha3": "ATF",
+        "flag": "https://flagcdn.com/w320/tf.png",
+        "phone_code": null,
+        "phone_codes": [],
+        "en": {
+            "name": "French Southern Territories"
+        },
+        "fr": {
+            "name": "Terres australes françaises"
+        }
+    },
+    "TG": {
+        "code": "TG",
+        "code_alpha3": "TGO",
+        "flag": "https://flagcdn.com/w320/tg.png",
+        "phone_code": "+228",
+        "phone_codes": [
+            "+228"
+        ],
+        "en": {
+            "name": "Togo"
+        },
+        "fr": {
+            "name": "Togo"
+        }
+    },
+    "TH": {
+        "code": "TH",
+        "code_alpha3": "THA",
+        "flag": "https://flagcdn.com/w320/th.png",
+        "phone_code": "+66",
+        "phone_codes": [
+            "+66"
+        ],
+        "en": {
+            "name": "Thailand"
+        },
+        "fr": {
+            "name": "Thaïlande"
+        }
+    },
+    "TJ": {
+        "code": "TJ",
+        "code_alpha3": "TJK",
+        "flag": "https://flagcdn.com/w320/tj.png",
+        "phone_code": "+992",
+        "phone_codes": [
+            "+992"
+        ],
+        "en": {
+            "name": "Tajikistan"
+        },
+        "fr": {
+            "name": "Tadjikistan"
+        }
+    },
+    "TK": {
+        "code": "TK",
+        "code_alpha3": "TKL",
+        "flag": "https://flagcdn.com/w320/tk.png",
+        "phone_code": "+690",
+        "phone_codes": [
+            "+690"
+        ],
+        "en": {
+            "name": "Tokelau"
+        },
+        "fr": {
+            "name": "Tokelau"
+        }
+    },
+    "TL": {
+        "code": "TL",
+        "code_alpha3": "TLS",
+        "flag": "https://flagcdn.com/w320/tl.png",
+        "phone_code": "+670",
+        "phone_codes": [
+            "+670"
+        ],
+        "en": {
+            "name": "Timor-Leste"
+        },
+        "fr": {
+            "name": "Timor oriental"
+        }
+    },
+    "TM": {
+        "code": "TM",
+        "code_alpha3": "TKM",
+        "flag": "https://flagcdn.com/w320/tm.png",
+        "phone_code": "+993",
+        "phone_codes": [
+            "+993"
+        ],
+        "en": {
+            "name": "Turkmenistan"
+        },
+        "fr": {
+            "name": "Turkménistan"
+        }
+    },
+    "TN": {
+        "code": "TN",
+        "code_alpha3": "TUN",
+        "flag": "https://flagcdn.com/w320/tn.png",
+        "phone_code": "+216",
+        "phone_codes": [
+            "+216"
+        ],
+        "en": {
+            "name": "Tunisia"
+        },
+        "fr": {
+            "name": "Tunisie"
+        }
+    },
+    "TO": {
+        "code": "TO",
+        "code_alpha3": "TON",
+        "flag": "https://flagcdn.com/w320/to.png",
+        "phone_code": "+676",
+        "phone_codes": [
+            "+676"
+        ],
+        "en": {
+            "name": "Tonga"
+        },
+        "fr": {
+            "name": "Tonga"
+        }
+    },
+    "TR": {
+        "code": "TR",
+        "code_alpha3": "TUR",
+        "flag": "https://flagcdn.com/w320/tr.png",
+        "phone_code": "+90",
+        "phone_codes": [
+            "+90"
+        ],
+        "en": {
+            "name": "Türkiye"
+        },
+        "fr": {
+            "name": "Turquie"
+        }
+    },
+    "TT": {
+        "code": "TT",
+        "code_alpha3": "TTO",
+        "flag": "https://flagcdn.com/w320/tt.png",
+        "phone_code": "+1868",
+        "phone_codes": [
+            "+1868"
+        ],
+        "en": {
+            "name": "Trinidad & Tobago"
+        },
+        "fr": {
+            "name": "Trinité-et-Tobago"
+        }
+    },
+    "TV": {
+        "code": "TV",
+        "code_alpha3": "TUV",
+        "flag": "https://flagcdn.com/w320/tv.png",
+        "phone_code": "+688",
+        "phone_codes": [
+            "+688"
+        ],
+        "en": {
+            "name": "Tuvalu"
+        },
+        "fr": {
+            "name": "Tuvalu"
+        }
+    },
+    "TW": {
+        "code": "TW",
+        "code_alpha3": "TWN",
+        "flag": "https://flagcdn.com/w320/tw.png",
+        "phone_code": "+886",
+        "phone_codes": [
+            "+886"
+        ],
+        "en": {
+            "name": "Taiwan"
+        },
+        "fr": {
+            "name": "Taïwan"
+        }
+    },
+    "TZ": {
+        "code": "TZ",
+        "code_alpha3": "TZA",
+        "flag": "https://flagcdn.com/w320/tz.png",
+        "phone_code": "+255",
+        "phone_codes": [
+            "+255"
+        ],
+        "en": {
+            "name": "Tanzania"
+        },
+        "fr": {
+            "name": "Tanzanie"
+        }
+    },
+    "UA": {
+        "code": "UA",
+        "code_alpha3": "UKR",
+        "flag": "https://flagcdn.com/w320/ua.png",
+        "phone_code": "+380",
+        "phone_codes": [
+            "+380"
+        ],
+        "en": {
+            "name": "Ukraine"
+        },
+        "fr": {
+            "name": "Ukraine"
+        }
+    },
+    "UG": {
+        "code": "UG",
+        "code_alpha3": "UGA",
+        "flag": "https://flagcdn.com/w320/ug.png",
+        "phone_code": "+256",
+        "phone_codes": [
+            "+256"
+        ],
+        "en": {
+            "name": "Uganda"
+        },
+        "fr": {
+            "name": "Ouganda"
+        }
+    },
+    "UM": {
+        "code": "UM",
+        "code_alpha3": "UMI",
+        "flag": "https://flagcdn.com/w320/um.png",
+        "phone_code": null,
+        "phone_codes": [],
+        "en": {
+            "name": "U.S. Outlying Islands"
+        },
+        "fr": {
+            "name": "Îles mineures éloignées des États-Unis"
+        }
+    },
+    "US": {
+        "code": "US",
+        "code_alpha3": "USA",
+        "flag": "https://flagcdn.com/w320/us.png",
+        "phone_code": "+1",
+        "phone_codes": [
+            "+1"
+        ],
+        "en": {
+            "name": "United States"
+        },
+        "fr": {
+            "name": "États-Unis"
+        }
+    },
+    "UY": {
+        "code": "UY",
+        "code_alpha3": "URY",
+        "flag": "https://flagcdn.com/w320/uy.png",
+        "phone_code": "+598",
+        "phone_codes": [
+            "+598"
+        ],
+        "en": {
+            "name": "Uruguay"
+        },
+        "fr": {
+            "name": "Uruguay"
+        }
+    },
+    "UZ": {
+        "code": "UZ",
+        "code_alpha3": "UZB",
+        "flag": "https://flagcdn.com/w320/uz.png",
+        "phone_code": "+998",
+        "phone_codes": [
+            "+998"
+        ],
+        "en": {
+            "name": "Uzbekistan"
+        },
+        "fr": {
+            "name": "Ouzbékistan"
+        }
+    },
+    "VA": {
+        "code": "VA",
+        "code_alpha3": "VAT",
+        "flag": "https://flagcdn.com/w320/va.png",
+        "phone_code": "+39",
+        "phone_codes": [
+            "+39"
+        ],
+        "en": {
+            "name": "Vatican City"
+        },
+        "fr": {
+            "name": "État de la Cité du Vatican"
+        }
+    },
+    "VC": {
+        "code": "VC",
+        "code_alpha3": "VCT",
+        "flag": "https://flagcdn.com/w320/vc.png",
+        "phone_code": "+1784",
+        "phone_codes": [
+            "+1784"
+        ],
+        "en": {
+            "name": "St. Vincent & Grenadines"
+        },
+        "fr": {
+            "name": "Saint-Vincent-et-les Grenadines"
+        }
+    },
+    "VE": {
+        "code": "VE",
+        "code_alpha3": "VEN",
+        "flag": "https://flagcdn.com/w320/ve.png",
+        "phone_code": "+58",
+        "phone_codes": [
+            "+58"
+        ],
+        "en": {
+            "name": "Venezuela"
+        },
+        "fr": {
+            "name": "Venezuela"
+        }
+    },
+    "VG": {
+        "code": "VG",
+        "code_alpha3": "VGB",
+        "flag": "https://flagcdn.com/w320/vg.png",
+        "phone_code": "+1284",
+        "phone_codes": [
+            "+1284"
+        ],
+        "en": {
+            "name": "British Virgin Islands"
+        },
+        "fr": {
+            "name": "Îles Vierges britanniques"
+        }
+    },
+    "VI": {
+        "code": "VI",
+        "code_alpha3": "VIR",
+        "flag": "https://flagcdn.com/w320/vi.png",
+        "phone_code": "+1340",
+        "phone_codes": [
+            "+1340"
+        ],
+        "en": {
+            "name": "U.S. Virgin Islands"
+        },
+        "fr": {
+            "name": "Îles Vierges des États-Unis"
+        }
+    },
+    "VN": {
+        "code": "VN",
+        "code_alpha3": "VNM",
+        "flag": "https://flagcdn.com/w320/vn.png",
+        "phone_code": "+84",
+        "phone_codes": [
+            "+84"
+        ],
+        "en": {
+            "name": "Vietnam"
+        },
+        "fr": {
+            "name": "Viêt Nam"
+        }
+    },
+    "VU": {
+        "code": "VU",
+        "code_alpha3": "VUT",
+        "flag": "https://flagcdn.com/w320/vu.png",
+        "phone_code": "+678",
+        "phone_codes": [
+            "+678"
+        ],
+        "en": {
+            "name": "Vanuatu"
+        },
+        "fr": {
+            "name": "Vanuatu"
+        }
+    },
+    "WF": {
+        "code": "WF",
+        "code_alpha3": "WLF",
+        "flag": "https://flagcdn.com/w320/wf.png",
+        "phone_code": "+681",
+        "phone_codes": [
+            "+681"
+        ],
+        "en": {
+            "name": "Wallis & Futuna"
+        },
+        "fr": {
+            "name": "Wallis-et-Futuna"
+        }
+    },
+    "WS": {
+        "code": "WS",
+        "code_alpha3": "WSM",
+        "flag": "https://flagcdn.com/w320/ws.png",
+        "phone_code": "+685",
+        "phone_codes": [
+            "+685"
+        ],
+        "en": {
+            "name": "Samoa"
+        },
+        "fr": {
+            "name": "Samoa"
+        }
+    },
+    "XK": {
+        "code": "XK",
+        "code_alpha3": null,
+        "flag": "https://flagcdn.com/w320/xk.png",
+        "phone_code": "+383",
+        "phone_codes": [
+            "+383"
+        ],
+        "en": {
+            "name": "Kosovo"
+        },
+        "fr": {
+            "name": "Kosovo"
+        }
+    },
+    "YE": {
+        "code": "YE",
+        "code_alpha3": "YEM",
+        "flag": "https://flagcdn.com/w320/ye.png",
+        "phone_code": "+967",
+        "phone_codes": [
+            "+967"
+        ],
+        "en": {
+            "name": "Yemen"
+        },
+        "fr": {
+            "name": "Yémen"
+        }
+    },
+    "YT": {
+        "code": "YT",
+        "code_alpha3": "MYT",
+        "flag": "https://flagcdn.com/w320/yt.png",
+        "phone_code": "+262",
+        "phone_codes": [
+            "+262"
+        ],
+        "en": {
+            "name": "Mayotte"
+        },
+        "fr": {
+            "name": "Mayotte"
+        }
+    },
+    "ZA": {
+        "code": "ZA",
+        "code_alpha3": "ZAF",
+        "flag": "https://flagcdn.com/w320/za.png",
+        "phone_code": "+27",
+        "phone_codes": [
+            "+27"
+        ],
+        "en": {
+            "name": "South Africa"
+        },
+        "fr": {
+            "name": "Afrique du Sud"
+        }
+    },
+    "ZM": {
+        "code": "ZM",
+        "code_alpha3": "ZMB",
+        "flag": "https://flagcdn.com/w320/zm.png",
+        "phone_code": "+260",
+        "phone_codes": [
+            "+260"
+        ],
+        "en": {
+            "name": "Zambia"
+        },
+        "fr": {
+            "name": "Zambie"
+        }
+    },
+    "ZW": {
+        "code": "ZW",
+        "code_alpha3": "ZWE",
+        "flag": "https://flagcdn.com/w320/zw.png",
+        "phone_code": "+263",
+        "phone_codes": [
+            "+263"
+        ],
+        "en": {
+            "name": "Zimbabwe"
+        },
+        "fr": {
+            "name": "Zimbabwe"
+        }
+    }
+}

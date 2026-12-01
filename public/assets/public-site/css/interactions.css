@@ -1,0 +1,247 @@
+/* Main-site controls. The backup uses only the original stylesheet. */
+.editorial-menu-button,
+.editorial-arrow {
+    display: inline-grid;
+    place-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--editorial-rule);
+    border-radius: 50%;
+    color: inherit;
+}
+
+.editorial-menu-button { gap: 5px; }
+.editorial-menu-button span { display: block; width: 17px; height: 2px; background: currentColor; }
+.editorial-menu-button span:last-child { width: 12px; }
+.editorial-drawer { width: min(27rem, 92vw); }
+.editorial-drawer-links > a { font-size: clamp(1.35rem, 5vw, 2.3rem); font-weight: 700; line-height: 1.15; }
+.editorial-drawer-links [aria-current] { text-decoration: underline; text-underline-offset: .2em; }
+.public-editorial .site-navbar .editorial-dark-logo { display: none; }
+
+/* Incoming slides use the same grid during the Bootstrap transition. */
+.public-editorial .editorial-slides :is(.carousel-item-next, .carousel-item-prev) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+.editorial-slide-controls { border-top: 1px solid var(--editorial-rule); }
+.editorial-slide-controls output { font-variant-numeric: tabular-nums; }
+.editorial-arrow { font-size: 1.3rem; }
+.editorial-arrow:hover:not(:disabled), .editorial-menu-button:hover { border-color: #eb3f3a; }
+
+/* Replay the caption sequence each time Bootstrap marks a new slide active. */
+.editorial-slides { --slide-copy-offset: -100vw; }
+@media (min-width: 992px) {
+    .editorial-slides .editorial-image-start { --slide-copy-offset: 100vw; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    /* Keep the photo on its own during the carousel transition. */
+    .editorial-slides.is-transitioning .site-hero-copy,
+    .editorial-slides .carousel-item:not(.active) .site-hero-copy {
+        visibility: hidden;
+    }
+
+    .editorial-slides:not(.is-transitioning) .carousel-item.active .site-hero-copy .display-4 {
+        animation: editorial-copy-in .68s .1s ease-out both;
+    }
+    .editorial-slides:not(.is-transitioning) .carousel-item.active .site-hero-copy .lead {
+        animation: editorial-copy-in .62s .28s ease-out both;
+    }
+    .editorial-slides:not(.is-transitioning) .carousel-item.active .site-hero-copy .btn {
+        animation: editorial-button-in .58s .58s ease-out both;
+    }
+    .editorial-slides:not(.is-transitioning) .carousel-item.active .site-hero-copy .btn + .btn {
+        animation-delay: .72s;
+    }
+}
+
+@keyframes editorial-copy-in {
+    from { opacity: 0; transform: translateX(var(--slide-copy-offset)); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes editorial-button-in {
+    from { opacity: 0; transform: translateY(100vh); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (min-width: 992px) {
+    .public-editorial .editorial-slides :is(.carousel-item-next, .carousel-item-prev) { grid-template-columns: 1.05fr 1fr; }
+}
+@media (max-width: 991.98px) {
+    /* Give the logo room to grow without adding padding above and below it. */
+    .public-editorial .site-navbar { padding-block: 12px; }
+    .public-editorial .site-navbar .navbar-brand { padding-block: 0; }
+    .public-editorial .site-navbar .navbar-brand img { width: min(58vw, 250px); max-height: none; height: auto; }
+
+    /* Keep the home header above the first photo without reserving layout space. */
+    .public-editorial.editorial-home header.site-header {
+        position: fixed;
+        inset: 0 0 auto;
+        background: transparent !important;
+        border: 0;
+    }
+    .editorial-home .site-navbar .navbar-brand img:not(.editorial-dark-logo) { display: none; }
+    .public-editorial.editorial-home .site-navbar .editorial-dark-logo {
+        display: block;
+        filter: drop-shadow(0 1px 5px #0009);
+    }
+    .editorial-home .editorial-menu-button { color: white; background: #1816178c; border-color: #ffffff80; }
+
+    /* Once scrolling begins, use the standard light header even in dark mode. */
+    .public-editorial.editorial-home header.site-header.is-scrolled {
+        background: #fff !important;
+        border-bottom: 1px solid #e3dad3;
+    }
+    .public-editorial.editorial-home .is-scrolled .navbar-brand img:not(.editorial-dark-logo) { display: block; }
+    .public-editorial.editorial-home .is-scrolled .navbar-brand .editorial-dark-logo { display: none; }
+    .public-editorial.editorial-home .is-scrolled .editorial-menu-button {
+        color: #201c1b;
+        background: transparent;
+        border-color: #e3dad3;
+    }
+}
+
+@media (max-width: 575.98px) {
+    /* Equal side tracks center the logo independently of the menu button. */
+    .public-editorial .site-navbar > .container-fluid {
+        display: grid;
+        grid-template-columns: 48px minmax(0, 1fr) 48px;
+        padding-inline: 12px !important;
+    }
+    .public-editorial .site-navbar .editorial-menu-button { grid-column: 1; margin: 0 !important; }
+    .public-editorial .site-navbar .navbar-brand {
+        grid-column: 2;
+        justify-self: center;
+        margin: 0 !important;
+        max-width: 100%;
+    }
+    .public-editorial .site-navbar .navbar-brand img { max-width: 100%; width: 250px; }
+}
+
+/* Floating tools keep clear of the document and never intercept pointer input. */
+.editorial-theme, .editorial-back-top {
+    position: fixed;
+    right: max(.9rem, env(safe-area-inset-right));
+    z-index: 1035;
+    color: var(--editorial-ink);
+    background: var(--editorial-paper);
+}
+.editorial-theme {
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    border: 1px solid var(--editorial-rule);
+    border-radius: 2rem;
+    padding: .6rem .8rem;
+}
+.editorial-theme i { padding: .15rem .25rem; }
+.editorial-theme[aria-pressed="false"] .fa-sun,
+.editorial-theme[aria-pressed="true"] .fa-moon { color: #db3b35; }
+.editorial-back-top {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    bottom: 4.1rem;
+    padding: .55rem .3rem;
+    border-radius: .2rem;
+    writing-mode: vertical-rl;
+    font-size: .72rem;
+    font-weight: 700;
+}
+.editorial-back-top::after { content: ""; height: 2.4rem; width: 1px; background: currentColor; }
+.editorial-pointer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1100;
+    pointer-events: none;
+}
+.editorial-pointer::before, .editorial-pointer::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    translate: -50% -50%;
+    border-radius: 50%;
+}
+.editorial-pointer::before { width: 30px; height: 30px; border: 1px solid #eb3f3a; }
+.editorial-pointer::after {
+    width: 7px;
+    height: 7px;
+    background: #eb3f3a;
+    transition: transform .15s ease, opacity .15s ease;
+}
+.editorial-pointer.is-interactive::after { transform: scale(2.65); opacity: .65; }
+.editorial-pointer[hidden], .editorial-back-top[hidden] { display: none; }
+
+/* Theme tokens are applied only to the main site, including the Bootstrap drawer. */
+[data-public-theme="dark"] .public-editorial {
+    color-scheme: dark;
+    --editorial-ink: #f6efec;
+    --editorial-paper: #1a1819;
+    --editorial-rule: #433a39;
+    --editorial-accent: #ff746d;
+    --bs-dark: #f6efec;
+    --bs-body-color: #e0d7d4;
+    background: #171516;
+    color: var(--bs-body-color);
+}
+[data-public-theme="dark"] .public-editorial :is(.site-header, .offcanvas, .dropdown-menu, .site-feature, .site-quote) {
+    background: #221f20 !important;
+    color: var(--bs-body-color);
+}
+[data-public-theme="dark"] .public-editorial :is(.site-navbar .navbar-brand img:not(.editorial-dark-logo)) { display: none; }
+[data-public-theme="dark"] .public-editorial .site-navbar .editorial-dark-logo { display: block; }
+[data-public-theme="dark"] .public-editorial .site-hero-copy .lead { color: var(--bs-body-color) !important; }
+[data-public-theme="dark"] .public-editorial :is(.site-sourcing, .footer) { background: #121011 !important; }
+[data-public-theme="dark"] .public-editorial a:not(.btn):not(.nav-link) { color: #ff8279; }
+[data-public-theme="dark"] .public-editorial .site-navbar .dropdown-item { color: var(--bs-body-color); }
+[data-public-theme="dark"] .public-editorial .site-navbar .nav-link.active { color: #ff8279; }
+[data-public-theme="dark"] .public-editorial .btn-close { filter: invert(1); }
+[data-public-theme="dark"] .public-editorial .site-quote .form-control { background: #161415; color: #fff; border-color: #655a58; }
+
+/* The caption determines the slide height, even when long translations wrap. */
+@media (max-width: 991.98px) {
+    .public-editorial .editorial-slides .carousel-item {
+        height: auto;
+        min-height: 100vh;
+        min-height: 100svh;
+        margin-top: 0;
+    }
+
+    .public-editorial .editorial-slides .site-hero-image {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+    }
+
+    .public-editorial .editorial-slides .carousel-inner .carousel-item .site-hero-caption {
+        position: relative;
+        grid-row: 1;
+        height: auto;
+        min-height: inherit;
+        align-items: center;
+        justify-content: center;
+        padding: clamp(4.75rem, 12svh, 7rem) clamp(1rem, 5vw, 3rem);
+        text-align: center;
+        background: linear-gradient(180deg, #15131670, #151316ae 42%, #151316c9);
+    }
+
+    .public-editorial .editorial-slides .site-hero-copy,
+    .public-editorial .editorial-slides .site-hero-copy .lead { margin-inline: auto; }
+    .public-editorial .editorial-slides .site-hero-copy .d-flex { justify-content: center; }
+
+    .public-editorial .editorial-slides .site-hero-copy :is(.display-4, .lead),
+    .public-editorial .editorial-slides .site-hero-copy .btn-outline-light {
+        color: #fff !important;
+    }
+
+    .public-editorial .editorial-slides .site-hero-copy .btn-outline-light {
+        border-color: #fff;
+    }
+
+    .public-editorial .editorial-slides .site-hero-copy .btn-outline-light:hover,
+    .public-editorial .editorial-slides .site-hero-copy .btn-outline-light:focus-visible {
+        color: #201c1b !important;
+        background: #fff;
+    }
+}

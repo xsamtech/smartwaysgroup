@@ -1,0 +1,178 @@
+/* This stylesheet is loaded only by the main site. Bootstrap still provides
+   the grid, spacing, navigation, buttons and form controls for both designs. */
+.public-editorial {
+    --editorial-ink: #201c1b;
+    --editorial-paper: #f5f0eb;
+    --editorial-rule: #e3dad3;
+    --editorial-accent: #a82a26;
+}
+
+/* In the main header, the logo and actions sit on the same grid as the content. */
+.public-editorial .site-header {
+    box-shadow: none !important;
+    border-bottom: 1px solid var(--editorial-rule);
+}
+
+.public-editorial .site-navbar > .container-fluid {
+    max-width: 1440px;
+}
+
+.public-editorial .site-navbar .navbar-nav .nav-link {
+    font-weight: 650;
+}
+
+.public-editorial .site-navbar .quote-link {
+    border-radius: .3rem !important;
+}
+
+/* Put photos first on compact screens; desktop slides alternate the image side. */
+.public-editorial .site-hero {
+    background: var(--editorial-paper);
+}
+
+.public-editorial .site-hero .carousel-item.active {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.public-editorial .site-hero .site-hero-image {
+    grid-row: 1;
+    height: clamp(16rem, 66vw, 26rem);
+    object-position: 70% center;
+}
+
+.public-editorial .site-hero .carousel-inner .carousel-item .site-hero-caption {
+    position: static;
+    grid-row: 2;
+    align-items: center;
+    justify-content: flex-start;
+    background: none;
+    padding: clamp(2.75rem, 6vw, 6rem) clamp(1rem, 4vw, 5rem);
+}
+
+.public-editorial .site-hero-caption .container {
+    padding: 0;
+}
+
+.public-editorial .site-hero-copy .display-4 {
+    color: var(--editorial-ink) !important;
+    font-size: clamp(2.2rem, 4.8vw, 5rem);
+    letter-spacing: -.06em;
+    line-height: 1.04;
+    text-wrap: balance;
+}
+
+.public-editorial .site-hero-copy .lead {
+    color: #534944 !important;
+    max-width: 31rem;
+}
+
+.public-editorial .site-hero-copy .btn-outline-light {
+    color: var(--editorial-ink);
+    border-color: #897870;
+}
+
+.public-editorial .site-hero-copy .btn-outline-light:hover,
+.public-editorial .site-hero-copy .btn-outline-light:focus-visible {
+    background: var(--editorial-ink);
+    border-color: var(--editorial-ink);
+    color: white;
+}
+
+@media (min-width: 992px) {
+    .public-editorial .site-hero .carousel-item.active {
+        grid-template-columns: 1.05fr 1fr;
+    }
+
+    .public-editorial .site-hero .site-hero-image {
+        grid-column: 2;
+        grid-row: 1;
+        height: 100%;
+        min-height: 35rem;
+    }
+
+    .public-editorial .site-hero .carousel-inner .carousel-item .site-hero-caption {
+        grid-column: 1;
+        grid-row: 1;
+        padding-inline-start: clamp(2rem, calc((100vw - 1260px) / 2), 13rem);
+    }
+
+    .public-editorial .editorial-slides .site-hero-copy {
+        margin-inline-start: auto;
+        text-align: end;
+    }
+
+    .public-editorial .editorial-slides .site-hero-copy .lead {
+        margin-inline-start: auto;
+    }
+
+    .public-editorial .editorial-slides .site-hero-copy .d-flex {
+        justify-content: flex-end;
+    }
+
+    /* Even slides place the image first and point the copy back toward it. */
+    .public-editorial .editorial-slides .editorial-image-start .site-hero-image {
+        grid-column: 1;
+    }
+
+    .public-editorial .editorial-slides .carousel-inner .editorial-image-start .site-hero-caption {
+        grid-column: 2;
+        padding-inline: clamp(1rem, 4vw, 5rem) clamp(2rem, calc((100vw - 1260px) / 2), 13rem);
+    }
+
+    .public-editorial .editorial-image-start .site-hero-copy,
+    .public-editorial .editorial-image-start .site-hero-copy .lead {
+        margin-inline-start: 0;
+        text-align: start;
+    }
+
+    .public-editorial .editorial-image-start .site-hero-copy .d-flex {
+        justify-content: flex-start;
+    }
+}
+
+/* Interior pages share the same image and copy, with a shorter title band. */
+.public-editorial .site-breadcrumb {
+    background-position: center 52%;
+}
+
+.public-editorial .site-breadcrumb h1,
+.public-editorial main h2:not(.h5) {
+    letter-spacing: -.045em;
+    text-wrap: balance;
+}
+
+.public-editorial .site-method,
+.public-editorial main > section.bg-light {
+    background-color: var(--editorial-paper) !important;
+}
+
+/* Cards get thin rules and compact icons, while their Bootstrap columns remain shared. */
+.public-editorial .feature .site-feature {
+    box-shadow: none;
+    border: 1px solid var(--editorial-rule) !important;
+    border-radius: 0;
+    transition: border-color .18s ease;
+}
+
+.public-editorial .feature .site-feature:hover,
+.public-editorial .feature .site-feature:focus-within {
+    border-color: var(--editorial-accent) !important;
+}
+
+.public-editorial .site-feature-icon {
+    background: transparent;
+    border: 1px solid var(--editorial-rule);
+    border-radius: .25rem;
+    color: var(--editorial-accent);
+}
+
+.public-editorial .site-sourcing,
+.public-editorial .footer {
+    background-color: var(--editorial-ink) !important;
+}
+
+.public-editorial .site-quote {
+    border-color: var(--editorial-rule) !important;
+    box-shadow: 0 1rem 3rem #37211a0d;
+}
