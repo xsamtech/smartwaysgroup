@@ -1,4 +1,6 @@
 /* Main-site controls. The backup uses only the original stylesheet. */
+.public-editorial .site-header { background-color: var(--editorial-header-surface, #fff); }
+
 .editorial-menu-button,
 .editorial-arrow {
     display: inline-grid;
@@ -78,7 +80,7 @@
     .public-editorial.editorial-home header.site-header {
         position: fixed;
         inset: 0 0 auto;
-        background: transparent !important;
+        background-color: transparent;
         border: 0;
     }
     .editorial-home .site-navbar .navbar-brand img:not(.editorial-dark-logo) { display: none; }
@@ -90,8 +92,8 @@
 
     /* Once scrolling begins, match the header, logo and button to the active theme. */
     .public-editorial.editorial-home header.site-header.is-scrolled {
-        background: #fff !important;
-        border-bottom: 1px solid #e3dad3;
+        background-color: var(--editorial-header-surface, #fff);
+        border-bottom: 1px solid var(--editorial-rule);
     }
     :root:not([data-public-theme="dark"]) .editorial-home .is-scrolled .navbar-brand img:not(.editorial-dark-logo) { display: block; }
     :root:not([data-public-theme="dark"]) .editorial-home .is-scrolled .navbar-brand .editorial-dark-logo { display: none; }
@@ -99,10 +101,6 @@
         color: #201c1b;
         background: transparent;
         border-color: #e3dad3;
-    }
-    [data-public-theme="dark"] .public-editorial.editorial-home header.site-header.is-scrolled {
-        background: #221f20 !important;
-        border-color: var(--editorial-rule);
     }
     [data-public-theme="dark"] .editorial-home .is-scrolled .editorial-menu-button {
         color: var(--editorial-ink);
@@ -183,6 +181,7 @@
 
 /* Theme tokens are applied only to the main site, including the Bootstrap drawer. */
 [data-public-theme="dark"] .public-editorial {
+    --editorial-header-surface: #221f20;
     color-scheme: dark;
     --editorial-ink: #f6efec;
     --editorial-paper: #1a1819;
@@ -193,7 +192,7 @@
     background: #171516;
     color: var(--bs-body-color);
 }
-[data-public-theme="dark"] .public-editorial :is(.site-header, .offcanvas, .dropdown-menu, .site-feature, .site-quote) {
+[data-public-theme="dark"] .public-editorial :is(.offcanvas, .dropdown-menu, .site-feature, .site-quote) {
     background: #221f20 !important;
     color: var(--bs-body-color);
 }

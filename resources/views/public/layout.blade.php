@@ -21,7 +21,7 @@
     <link href="{{ asset('assets/public-site/css/smartways.css') }}" rel="stylesheet">
     @unless ($isBackup)
         <link href="{{ asset('assets/public-site/css/editorial.css') }}" rel="stylesheet">
-        <link href="{{ asset('assets/public-site/css/interactions.css') }}" rel="stylesheet">
+        <link href="{{ asset('assets/public-site/css/interactions.css') }}?v={{ filemtime(public_path('assets/public-site/css/interactions.css')) }}" rel="stylesheet">
         {{-- Restore the saved theme before the first paint. --}}
         <script>try { if (localStorage.getItem('smartways-theme') === 'dark') document.documentElement.dataset.publicTheme = 'dark'; } catch {}</script>
     @endunless
@@ -34,7 +34,7 @@
     $targetLanguage = $targetLocale === 'en' ? 'English' : 'Français';
 @endphp
 <a href="#content" class="visually-hidden-focusable position-absolute top-0 start-0 z-index-1 bg-white p-2">{{ $copy['skip'] }}</a>
-<header class="site-header sticky-top bg-white shadow-sm">
+<header @class(['site-header sticky-top shadow-sm', 'bg-white' => $isBackup])>
     <nav class="navbar navbar-expand-lg navbar-light site-navbar" aria-label="{{ $locale === 'fr' ? 'Navigation principale' : 'Main navigation' }}">
         <div class="container-fluid px-3 px-lg-4">
             @unless ($isBackup)
@@ -127,7 +127,7 @@
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
 @unless ($isBackup)
-    <script src="{{ asset('assets/public-site/js/editorial.js') }}" defer></script>
+    <script src="{{ asset('assets/public-site/js/editorial.js') }}?v={{ filemtime(public_path('assets/public-site/js/editorial.js')) }}" defer></script>
 @endunless
 @stack('scripts')
 </body>

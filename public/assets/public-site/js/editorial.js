@@ -25,7 +25,7 @@
     window.addEventListener('resize', positionBackTop);
     positionBackTop();
 
-    // The mobile header stays over the first image, then switches to solid white.
+    // The mobile header overlays the photo, then uses the active theme's solid surface.
     if (homeHeader) {
         const updateHeader = () => homeHeader.classList.toggle('is-scrolled', window.scrollY > 8);
         window.addEventListener('scroll', updateHeader, { passive: true });
@@ -74,7 +74,7 @@
         return true;
     }
 
-    // Allow three seconds per slide and stop rotating while it is out of view.
+    // Allow five seconds per slide and stop rotating while it is out of view.
     function scheduleRotation() {
         clearTimeout(rotationTimer);
         if (paused) return;
@@ -86,7 +86,7 @@
                 advance(1, true);
             }
             scheduleRotation();
-        }, 3000);
+        }, 5000);
     }
 
     function updateAutoplayControl() {
