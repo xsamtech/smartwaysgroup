@@ -88,17 +88,25 @@
     }
     .editorial-home .editorial-menu-button { color: white; background: #1816178c; border-color: #ffffff80; }
 
-    /* Once scrolling begins, use the standard light header even in dark mode. */
+    /* Once scrolling begins, match the header, logo and button to the active theme. */
     .public-editorial.editorial-home header.site-header.is-scrolled {
         background: #fff !important;
         border-bottom: 1px solid #e3dad3;
     }
-    .public-editorial.editorial-home .is-scrolled .navbar-brand img:not(.editorial-dark-logo) { display: block; }
-    .public-editorial.editorial-home .is-scrolled .navbar-brand .editorial-dark-logo { display: none; }
+    :root:not([data-public-theme="dark"]) .editorial-home .is-scrolled .navbar-brand img:not(.editorial-dark-logo) { display: block; }
+    :root:not([data-public-theme="dark"]) .editorial-home .is-scrolled .navbar-brand .editorial-dark-logo { display: none; }
     .public-editorial.editorial-home .is-scrolled .editorial-menu-button {
         color: #201c1b;
         background: transparent;
         border-color: #e3dad3;
+    }
+    [data-public-theme="dark"] .public-editorial.editorial-home header.site-header.is-scrolled {
+        background: #221f20 !important;
+        border-color: var(--editorial-rule);
+    }
+    [data-public-theme="dark"] .editorial-home .is-scrolled .editorial-menu-button {
+        color: var(--editorial-ink);
+        border-color: var(--editorial-rule);
     }
 }
 
